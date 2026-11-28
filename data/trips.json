@@ -750,7 +750,7 @@
      "dir": "back",
      "train": "Sumber Alam",
      "class": "Bus",
-     "from": "Agen Sumber Alam Dongkelan (about 15 km from the venue)",
+     "from": "Agen Sumber Alam Dongkelan (Traveloka name; Dongkelan junction, Ringroad Selatan, Bantul, about 15 km from the venue)",
      "to": "Terminal Tanjung Priok",
      "depDate": "2026-12-05",
      "dep": "18:20",
@@ -760,7 +760,7 @@
      "priceMax": null,
      "verified": true,
      "priceNote": "Traveloka, read 29 Nov 2026 06:29 WIB, filter departure 18.00-00.00 for Sat 5 Dec.",
-     "note": "Same 18:20 bus also lists Grogol 03:17, Kalideres 04:00, Ampera 04:09, Pondok Pinang 04:40 (Rp220k), and Kampung Rambutan 05:30, Pulo Gebang 05:45, Pasar Minggu 06:00 (Rp220k). The 18:25 from Giwangan and 18:30 from Pool Yogyakarta are similar. No Sumber Alam evening rows from Gamping or Jombor were listed; the Gamping agent only showed 15:20."
+     "note": "Google Maps has no pin named Sumber Alam at Dongkelan. Search 'Perempatan Dongkelan' (Dongkelan junction, Jl. Ringroad Selatan, Bantul): 15.3 km, 24-27 min by car from the venue. The agent is one of several bus agents on that corner (about Ringroad Selatan No.113-154). Same 18:20 bus also lists Grogol 03:17, Kalideres 04:00, Ampera 04:09, Pondok Pinang 04:40 (Rp220k), and Kampung Rambutan 05:30, Pulo Gebang 05:45, Pasar Minggu 06:00 (Rp220k). The 18:25 from Giwangan and 18:30 from Pool Yogyakarta are similar. No Sumber Alam evening rows from Gamping or Jombor were listed; the Gamping agent only showed 15:20."
     },
     {
      "id": "ret-damri-1800",
