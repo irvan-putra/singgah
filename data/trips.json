@@ -634,25 +634,23 @@
      "priceMax": null,
      "verified": true,
      "priceNote": "Traveloka listing shows Rp170,000, read 28 Nov 2026 20:01 WIB.",
-     "note": "Overnight, 11h55. Arrives 06:20 at Temon (Kulon Progo), about 44 km from Mlati, so the in-time check covers the bus only."
-    },
-    {
-     "id": "sa685-gamping",
-     "mode": "bus",
-     "dir": "out",
-     "train": "Sumber Alam, same 18:25 bus, drop at Gamping",
-     "class": "Bus",
-     "from": "Pondok Pinang (Agen Sumber Alam)",
-     "to": "Agen Sumber Alam Gamping (Sleman)",
-     "depDate": "2026-12-04",
-     "dep": "18:25",
-     "arrDate": "2026-12-05",
-     "arr": "06:50",
-     "price": 170000,
-     "priceMax": null,
-     "verified": true,
-     "priceNote": "Traveloka listing, Rp170,000, read 28 Nov 2026 20:01 WIB.",
-     "note": "Same departure as Sumber Alam 685 to Temon but dropping at Gamping, about 10 km from Mlati. Arrives 06:50. Other drop-offs on the same listing: Sentolo 06:35, Pedes 06:44, Giwangan 07:00, Pool Sumber Alam Yogyakarta 07:05."
+     "note": "",
+     "variants": [
+      {
+       "from": "Pondok Pinang (Agen Sumber Alam)",
+       "to": "Sumber Alam Temon (Kulon Progo)",
+       "dep": "18:25",
+       "arr": "06:20",
+       "note": "Overnight, 11h55. Arrives 06:20 at Temon (Kulon Progo), about 44 km from Mlati, so the in-time check covers the bus only."
+      },
+      {
+       "from": "Pondok Pinang (Agen Sumber Alam)",
+       "to": "Agen Sumber Alam Gamping (Sleman)",
+       "dep": "18:25",
+       "arr": "06:50",
+       "note": "Same departure as Sumber Alam 685 to Temon but dropping at Gamping, about 10 km from Mlati. Arrives 06:50. Other drop-offs on the same listing: Sentolo 06:35, Pedes 06:44, Giwangan 07:00, Pool Sumber Alam Yogyakarta 07:05."
+      }
+     ]
     },
     {
      "id": "annura-2115-jombor",
@@ -706,25 +704,23 @@
      "priceMax": null,
      "verified": true,
      "priceNote": "Traveloka, read 29 Nov 2026 06:29 WIB, filter departure 18.00-00.00 for Sat 5 Dec. Listed Rp275,000, shown discounted to Rp260,000.",
-     "note": "Other drop-offs: Bambu Apus 04:35, Pasar Rebo 04:40, Cilandak 04:50, MRT Lebak Bulus 05:00."
-    },
-    {
-     "id": "ret-agramas-1815-gamping",
-     "mode": "bus",
-     "dir": "back",
-     "train": "Agra Mas Executive",
-     "class": "Executive",
-     "from": "Agra Mas Gamping (Ringroad Barat)",
-     "to": "Terminal Bus Pulo Gebang",
-     "depDate": "2026-12-05",
-     "dep": "18:15",
-     "arrDate": "2026-12-06",
-     "arr": "04:10",
-     "price": 260000,
-     "priceMax": null,
-     "verified": true,
-     "priceNote": "Traveloka, read 29 Nov 2026 06:29 WIB, filter departure 18.00-00.00 for Sat 5 Dec. Listed Rp275,000, shown discounted to Rp260,000.",
-     "note": "Gamping is about 10 km (22 min in 17:30 traffic) from the venue. Other drop-offs: Bambu Apus 04:35, Pasar Rebo 04:40, Cilandak 04:50, MRT Lebak Bulus 05:00."
+     "note": "",
+     "variants": [
+      {
+       "from": "Terminal Jombor (about 1.8 km from the venue)",
+       "to": "Terminal Bus Pulo Gebang",
+       "dep": "18:00",
+       "arr": "04:10",
+       "note": "Other drop-offs: Bambu Apus 04:35, Pasar Rebo 04:40, Cilandak 04:50, MRT Lebak Bulus 05:00."
+      },
+      {
+       "from": "Agra Mas Gamping (Ringroad Barat)",
+       "to": "Terminal Bus Pulo Gebang",
+       "dep": "18:15",
+       "arr": "04:10",
+       "note": "Gamping is about 10 km (22 min in 17:30 traffic) from the venue. Other drop-offs: Bambu Apus 04:35, Pasar Rebo 04:40, Cilandak 04:50, MRT Lebak Bulus 05:00."
+      }
+     ]
     },
     {
      "id": "ret-royal-1825-gamping",
@@ -760,126 +756,58 @@
      "priceMax": null,
      "verified": true,
      "priceNote": "Traveloka, read 29 Nov 2026 06:29 WIB and confirmed on Irvan's screen 06:49 WIB, Sat 5 Dec, Rp220k.",
-     "note": "Google Maps has no pin named Sumber Alam at Dongkelan. Search 'Perempatan Dongkelan' (Jl. Ringroad Selatan, Bantul): 15.3 km, 24-27 min by car from the venue. Same bus as the 17:40 Gamping and 17:45 Jombor departures."
-    },
-    {
-     "id": "ret-sa-1820-dongkelan-grogol",
-     "mode": "bus",
-     "dir": "back",
-     "train": "Sumber Alam",
-     "class": "Bus",
-     "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
-     "to": "Terminal Grogol",
-     "depDate": "2026-12-05",
-     "dep": "18:20",
-     "arrDate": "2026-12-06",
-     "arr": "03:17",
-     "price": 220000,
-     "priceMax": null,
-     "verified": true,
-     "priceNote": "Traveloka, read 29 Nov 2026 06:50 WIB, Sat 5 Dec."
-    },
-    {
-     "id": "ret-sa-1820-dongkelan-kalideres",
-     "mode": "bus",
-     "dir": "back",
-     "train": "Sumber Alam",
-     "class": "Bus",
-     "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
-     "to": "Terminal Kalideres",
-     "depDate": "2026-12-05",
-     "dep": "18:20",
-     "arrDate": "2026-12-06",
-     "arr": "04:00",
-     "price": 220000,
-     "priceMax": null,
-     "verified": true,
-     "priceNote": "Traveloka, read 29 Nov 2026 06:50 WIB, Sat 5 Dec."
-    },
-    {
-     "id": "ret-sa-1820-dongkelan-ampera",
-     "mode": "bus",
-     "dir": "back",
-     "train": "Sumber Alam",
-     "class": "Bus",
-     "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
-     "to": "Agen Sumber Alam Ampera",
-     "depDate": "2026-12-05",
-     "dep": "18:20",
-     "arrDate": "2026-12-06",
-     "arr": "04:09",
-     "price": 220000,
-     "priceMax": null,
-     "verified": true,
-     "priceNote": "Traveloka, read 29 Nov 2026 06:50 WIB, Sat 5 Dec."
-    },
-    {
-     "id": "ret-sa-1820-dongkelan-pondokpinang",
-     "mode": "bus",
-     "dir": "back",
-     "train": "Sumber Alam",
-     "class": "Bus",
-     "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
-     "to": "Agen Sumber Alam Pondok Pinang",
-     "depDate": "2026-12-05",
-     "dep": "18:20",
-     "arrDate": "2026-12-06",
-     "arr": "04:40",
-     "price": 220000,
-     "priceMax": null,
-     "verified": true,
-     "priceNote": "Traveloka, read 29 Nov 2026 06:50 WIB, Sat 5 Dec."
-    },
-    {
-     "id": "ret-sa-1820-dongkelan-krambutan",
-     "mode": "bus",
-     "dir": "back",
-     "train": "Sumber Alam",
-     "class": "Bus",
-     "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
-     "to": "Terminal Kampung Rambutan",
-     "depDate": "2026-12-05",
-     "dep": "18:20",
-     "arrDate": "2026-12-06",
-     "arr": "05:30",
-     "price": 220000,
-     "priceMax": null,
-     "verified": true,
-     "priceNote": "Traveloka, read 29 Nov 2026 06:50 WIB, Sat 5 Dec."
-    },
-    {
-     "id": "ret-sa-1820-dongkelan-pulogebang",
-     "mode": "bus",
-     "dir": "back",
-     "train": "Sumber Alam",
-     "class": "Bus",
-     "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
-     "to": "Terminal Pulo Gebang",
-     "depDate": "2026-12-05",
-     "dep": "18:20",
-     "arrDate": "2026-12-06",
-     "arr": "05:45",
-     "price": 220000,
-     "priceMax": null,
-     "verified": true,
-     "priceNote": "Traveloka, read 29 Nov 2026 06:50 WIB, Sat 5 Dec."
-    },
-    {
-     "id": "ret-sa-1820-dongkelan-pasarminggu",
-     "mode": "bus",
-     "dir": "back",
-     "train": "Sumber Alam",
-     "class": "Bus",
-     "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
-     "to": "Terminal Pasar Minggu",
-     "depDate": "2026-12-05",
-     "dep": "18:20",
-     "arrDate": "2026-12-06",
-     "arr": "06:00",
-     "price": 220000,
-     "priceMax": null,
-     "verified": true,
-     "priceNote": "Traveloka, read 29 Nov 2026 06:50 WIB, Sat 5 Dec."
+     "note": "",
+     "variants": [
+      {
+       "from": "Agen Sumber Alam Dongkelan (Traveloka name; Dongkelan junction, Ringroad Selatan, Bantul, about 15 km from the venue)",
+       "to": "Terminal Tanjung Priok",
+       "dep": "18:20",
+       "arr": "02:36",
+       "note": "Google Maps has no pin named Sumber Alam at Dongkelan. Search 'Perempatan Dongkelan' (Jl. Ringroad Selatan, Bantul): 15.3 km, 24-27 min by car from the venue. Same bus as the 17:40 Gamping and 17:45 Jombor departures."
+      },
+      {
+       "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
+       "to": "Terminal Grogol",
+       "dep": "18:20",
+       "arr": "03:17"
+      },
+      {
+       "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
+       "to": "Terminal Kalideres",
+       "dep": "18:20",
+       "arr": "04:00"
+      },
+      {
+       "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
+       "to": "Agen Sumber Alam Ampera",
+       "dep": "18:20",
+       "arr": "04:09"
+      },
+      {
+       "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
+       "to": "Agen Sumber Alam Pondok Pinang",
+       "dep": "18:20",
+       "arr": "04:40"
+      },
+      {
+       "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
+       "to": "Terminal Kampung Rambutan",
+       "dep": "18:20",
+       "arr": "05:30"
+      },
+      {
+       "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
+       "to": "Terminal Pulo Gebang",
+       "dep": "18:20",
+       "arr": "05:45"
+      },
+      {
+       "from": "Agen Sumber Alam Dongkelan (Perempatan Dongkelan, about 15 km from the venue)",
+       "to": "Terminal Pasar Minggu",
+       "dep": "18:20",
+       "arr": "06:00"
+      }
+     ]
     },
     {
      "id": "ret-sa-1740-gamping-priok",
@@ -897,59 +825,35 @@
      "priceMax": null,
      "verified": true,
      "priceNote": "Traveloka, read 29 Nov 2026 06:50 WIB, Sat 5 Dec.",
-     "note": "Boarding by 17:40 means leaving the venue right at 17:00 and about 20 min to Gamping. Tight but possible; ask the agent how early to be there."
-    },
-    {
-     "id": "ret-sa-1740-gamping-pulogebang",
-     "mode": "bus",
-     "dir": "back",
-     "train": "Sumber Alam",
-     "class": "Bus",
-     "from": "Agen Sumber Alam Gamping (10 km, 16-19 min from the venue)",
-     "to": "Terminal Pulo Gebang",
-     "depDate": "2026-12-05",
-     "dep": "17:40",
-     "arrDate": "2026-12-06",
-     "arr": "05:45",
-     "price": 220000,
-     "priceMax": null,
-     "verified": true,
-     "priceNote": "Traveloka, read 29 Nov 2026 06:50 WIB, Sat 5 Dec."
-    },
-    {
-     "id": "ret-sa-1740-gamping-pondokpinang",
-     "mode": "bus",
-     "dir": "back",
-     "train": "Sumber Alam",
-     "class": "Bus",
-     "from": "Agen Sumber Alam Gamping (10 km, 16-19 min from the venue)",
-     "to": "Agen Sumber Alam Pondok Pinang",
-     "depDate": "2026-12-05",
-     "dep": "17:40",
-     "arrDate": "2026-12-06",
-     "arr": "04:40",
-     "price": 220000,
-     "priceMax": null,
-     "verified": true,
-     "priceNote": "Traveloka, read 29 Nov 2026 06:50 WIB, Sat 5 Dec."
-    },
-    {
-     "id": "ret-sa-1745-jombor-pondokpinang",
-     "mode": "bus",
-     "dir": "back",
-     "train": "Sumber Alam",
-     "class": "Bus",
-     "from": "Terminal Jombor (1.8 km, about 5 min from the venue)",
-     "to": "Agen Sumber Alam Pondok Pinang",
-     "depDate": "2026-12-05",
-     "dep": "17:45",
-     "arrDate": "2026-12-06",
-     "arr": "04:40",
-     "price": 220000,
-     "priceMax": null,
-     "verified": true,
-     "priceNote": "Traveloka, read 29 Nov 2026 06:50 WIB, Sat 5 Dec.",
-     "note": "Same Sumber Alam bus as the 17:40 Gamping departure. Other Jakarta drops for this Jombor departure were not read, but the Gamping and Dongkelan departures of this bus share the same drops."
+     "note": "",
+     "variants": [
+      {
+       "from": "Agen Sumber Alam Gamping (10 km, 16-19 min from the venue)",
+       "to": "Terminal Tanjung Priok",
+       "dep": "17:40",
+       "arr": "02:36",
+       "note": "Boarding by 17:40 means leaving the venue right at 17:00 and about 20 min to Gamping. Tight but possible; ask the agent how early to be there."
+      },
+      {
+       "from": "Agen Sumber Alam Gamping (10 km, 16-19 min from the venue)",
+       "to": "Agen Sumber Alam Pondok Pinang",
+       "dep": "17:40",
+       "arr": "04:40"
+      },
+      {
+       "from": "Agen Sumber Alam Gamping (10 km, 16-19 min from the venue)",
+       "to": "Terminal Pulo Gebang",
+       "dep": "17:40",
+       "arr": "05:45"
+      },
+      {
+       "from": "Terminal Jombor (1.8 km, about 5 min from the venue)",
+       "to": "Agen Sumber Alam Pondok Pinang",
+       "dep": "17:45",
+       "arr": "04:40",
+       "note": "Same Sumber Alam bus as the 17:40 Gamping departure. Other Jakarta drops for this Jombor departure were not read, but the Gamping and Dongkelan departures of this bus share the same drops."
+      }
+     ]
     },
     {
      "id": "ret-damri-1800",
@@ -1190,8 +1094,7 @@
      "id": "K",
      "name": "K: Sumber Alam bus there (Traveloka)",
      "legs": [
-      "sa685-out",
-      "sa685-gamping"
+      "sa685-out"
      ],
      "note": "Listing read 28 Nov 2026 20:01 WIB.",
      "buy": [

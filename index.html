@@ -203,6 +203,7 @@ function verdict(l){
  if(l.depDate>trip.event.date)return["day after","mut"];
  const need=addm(trip.event.date,trip.event.end,bufOf(l));
  return (l.depDate+l.dep)>=need?["leaves after the event","ok"]:["leaves too early","no"]}
+const varHtml=l=>{if(!l.variants)return"";const li=l.variants.map(v=>`<li>${v.depDate&&v.depDate!==l.depDate?dd(v.depDate)+" ":""}${v.dep} ${v.from} to ${v.to}, arrives ${v.arrDate&&v.arrDate!==l.arrDate?dd(v.arrDate)+" ":""}${v.arr}${v.note?`<br><span class="mut">${v.note}</span>`:""}</li>`).join("");return `<details style="margin-top:4px"><summary>${l.variants.length} pickup, drop-off and time variants</summary><ul style="margin:.3rem 0 0;padding-left:1.1rem">${li}</ul></details>`};
 function render(){
  $("head").innerHTML=`<div><b>${trip.event.name}</b>, ${dd(trip.event.date)} ${trip.event.start}-${trip.event.end} (WIB)<br><span class="mut">${trip.event.place}</span></div>`;
  $("book").href=trip.book||"#";
@@ -249,7 +250,7 @@ function render(){
  <td data-l="Departs">${dd(l.depDate)} ${l.dep}</td>
  <td data-l="Arrives">${l.arrDate?dd(l.arrDate)+" "+(l.arrDisplay||l.arr):"not found"}</td>
  <td data-l="Price">${rp(l.price,l.priceMax)}${pb} <span class="mut">(${l.priceNote})</span></td>
- <td data-l="Note"><span class="${c}">${v}.</span> ${l.note}</td>
+ <td data-l="Note"><span class="${c}">${v}.</span> ${l.note||""}${varHtml(l)}</td>
  <td data-l="Buy">${buyFor(l)}</td></tr>`}).join("");
  const excluded=trip.legs.length-legs.length, unverified=trip.legs.filter(l=>l.verified===false).length;
  $("count").textContent=ls.length+" options shown for this direction and transport selection. "+excluded+" rows excluded by the event-fit filter (sold out, arriving too late, or leaving too early); "+unverified+" options have unverified current prices/availability. Buffers: arrive at least 90 min (airport 150) before start, leave at least 60 min (airport 120) after the end. Tap a column heading to sort.";
