@@ -193,7 +193,7 @@ const evStart=()=>trip.event.date+trip.event.start, evEnd=()=>trip.event.date+tr
 const BUF={out:{ground:90,flight:150},back:{ground:60,flight:120}};
 const mins=t=>{const[h,m]=t.split(":").map(Number);return h*60+m};
 const addm=(d,t,m)=>{const x=new Date(d+"T00:00:00");x.setMinutes(mins(t)+m);const p=n=>String(n).padStart(2,"0");return x.getFullYear()+"-"+p(x.getMonth()+1)+"-"+p(x.getDate())+p(x.getHours())+":"+p(x.getMinutes())};
-const bufOf=l=>BUF[l.dir][(l.mode||"train")==="flight"?"flight":"ground"];
+const bufOf=l=>l.bufMin!=null?l.bufMin:BUF[l.dir][(l.mode||"train")==="flight"?"flight":"ground"];
 function verdict(l){
  if(l.soldOut)return["sold out","no"];
  if(l.dir==="out"){if(!l.arrDate)return["arrival unknown","mut"];
