@@ -1164,11 +1164,11 @@
      "url": "https://www.168railway.com/gapeka-2026/ka/2-anggrek"
     },
     {
-     "label": "tiket.com trains Surabaya to Jakarta, 12 Dec (listing rechecked 11 Dec 2026)",
+     "label": "tiket.com trains Surabaya to Jakarta, 12 Dec (listing rechecked 12 Dec 2026)",
      "url": "https://www.tiket.com/en-us/kereta-api/cari?d=SURABAYA&dt=CITY&a=JAKARTA&at=CITY&date=2026-12-12&adult=1&infant=0"
     },
     {
-     "label": "tiket.com trains Surabaya to Jakarta, 13 Dec (listing rechecked 11 Dec 2026)",
+     "label": "tiket.com trains Surabaya to Jakarta, 13 Dec (listing rechecked 12 Dec 2026)",
      "url": "https://www.tiket.com/en-us/kereta-api/cari?d=SURABAYA&dt=CITY&a=JAKARTA&at=CITY&date=2026-12-13&adult=1&infant=0"
     },
     {
@@ -1541,8 +1541,8 @@
      "dep": "20:30",
      "arrDate": "2026-12-13",
      "arr": "04:27",
-     "price": 720000,
-     "priceNote": "tiket.com train listing, checked live 28 Nov 2026 19:42-19:55 WIB: cheapest open class Executive Rp720.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Fare shown is the listing price, KAI may differ slightly.",
+     "price": 980000,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 07:12-07:13 WIB: cheapest open class Executive Rp980.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Fare shown is the listing price, KAI may differ slightly.",
      "note": "Same day as the event (ends 15:00).",
      "mode": "train",
      "priceMax": null,
@@ -1559,8 +1559,8 @@
      "dep": "21:30",
      "arrDate": "2026-12-13",
      "arr": "05:51",
-     "price": 750000,
-     "priceNote": "tiket.com train listing, checked live 28 Nov 2026 19:42-19:55 WIB: cheapest open class Executive Rp750.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Fare shown is the listing price, KAI may differ slightly.",
+     "price": 850000,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 07:12-07:13 WIB: cheapest open class Executive Rp850.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Fare shown is the listing price, KAI may differ slightly.",
      "note": "Same day as the event (ends 15:00).",
      "mode": "train",
      "priceMax": null,
@@ -1577,8 +1577,8 @@
      "dep": "21:39",
      "arrDate": "2026-12-13",
      "arr": "07:59",
-     "price": 660000,
-     "priceNote": "tiket.com train listing, checked live 9 Dec 2026 17:15-17:20 WIB: all Economy subclasses were sold out, cheapest open class Executive Rp660.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Fare shown is the listing price, KAI may differ slightly.",
+     "price": 680000,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 07:12-07:13 WIB: cheapest open class Executive Rp680.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Fare shown is the listing price, KAI may differ slightly.",
      "note": "Same day as the event (ends 15:00). Also leaves from Surabaya Pasarturi at 21:57. Economy sold out on tiket.com at the check time.",
      "mode": "train",
      "priceMax": null,
@@ -1723,12 +1723,13 @@
      "dep": "11:34",
      "arrDate": "2026-12-13",
      "arr": "20:59",
-     "price": 665000,
-     "priceNote": "tiket.com train listing, checked live 11 Dec 2026 07:29-07:31 WIB: cheapest open class Executive Rp665.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Fare shown is the listing price, KAI may differ slightly.",
-     "note": "Day after the event, needs a hotel night in Surabaya. Also leaves from Surabaya Pasarturi at 11:55.",
+     "price": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 07:12-07:13 WIB: all subclasses sold out at the check time; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026).",
+     "note": "Day after the event, needs a hotel night in Surabaya. Also leaves from Surabaya Pasarturi at 11:55. Sold out on tiket.com at the check time.",
      "mode": "train",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "soldOut": true
     },
     {
      "id": "t289-13",
@@ -1760,8 +1761,8 @@
      "dep": "14:45",
      "arrDate": "2026-12-14",
      "arr": "01:13",
-     "price": 500000,
-     "priceNote": "tiket.com train listing, checked live 28 Nov 2026 19:42-19:55 WIB: cheapest open class Economy Rp500.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Fare shown is the listing price, KAI may differ slightly.",
+     "price": 520000,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 07:12-07:13 WIB: cheapest open class Economy Rp520.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Fare shown is the listing price, KAI may differ slightly.",
      "note": "Day after the event, needs a hotel night in Surabaya.",
      "mode": "train",
      "priceMax": null,
@@ -1797,12 +1798,13 @@
      "dep": "19:10",
      "arrDate": "2026-12-14",
      "arr": "05:40",
-     "price": 880000,
-     "priceNote": "tiket.com train listing, checked live 11 Dec 2026 07:29-07:31 WIB: cheapest open class Executive Rp880.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Fare shown is the listing price, KAI may differ slightly.",
-     "note": "Day after the event, needs a hotel night in Surabaya.",
+     "price": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 07:12-07:13 WIB: all subclasses sold out at the check time; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026).",
+     "note": "Day after the event, needs a hotel night in Surabaya. Sold out on tiket.com at the check time.",
      "mode": "train",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "soldOut": true
     },
     {
      "id": "t41-13",
@@ -1815,12 +1817,13 @@
      "dep": "19:18",
      "arrDate": "2026-12-14",
      "arr": "04:39",
-     "price": 665000,
-     "priceNote": "tiket.com train listing, checked live 11 Dec 2026 07:29-07:31 WIB: cheapest open class Executive Rp665.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Fare shown is the listing price, KAI may differ slightly.",
-     "note": "Day after the event, needs a hotel night in Surabaya. Also leaves from Surabaya Pasarturi at 19:45.",
+     "price": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 07:12-07:13 WIB: all subclasses sold out at the check time; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026).",
+     "note": "Day after the event, needs a hotel night in Surabaya. Also leaves from Surabaya Pasarturi at 19:45. Sold out on tiket.com at the check time.",
      "mode": "train",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "soldOut": true
     },
     {
      "id": "t3-13",
@@ -1869,12 +1872,13 @@
      "dep": "21:39",
      "arrDate": "2026-12-14",
      "arr": "07:59",
-     "price": 680000,
-     "priceNote": "tiket.com train listing, checked live 11 Dec 2026 07:29-07:31 WIB: cheapest open class Executive Rp680.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Fare shown is the listing price, KAI may differ slightly.",
-     "note": "Day after the event, needs a hotel night in Surabaya. Also leaves from Surabaya Pasarturi at 21:57.",
+     "price": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 07:12-07:13 WIB: all subclasses sold out at the check time; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026).",
+     "note": "Day after the event, needs a hotel night in Surabaya. Also leaves from Surabaya Pasarturi at 21:57. Sold out on tiket.com at the check time.",
      "mode": "train",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "soldOut": true
     },
     {
      "id": "t295-13",
