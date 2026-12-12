@@ -6,6 +6,8 @@ live site: https://vanipy.com/singgah/
 
 trips so far: jakarta to jogja for PyJogja (sat 5 dec 2026, Garuda Spark Innovation Hub), jakarta to surabaya for SurabayaDev (sat 12 dec 2026), and jakarta to jogja for Bancakan JogjaDevs (sat 19 dec 2026, Universitas Teknologi Yogyakarta, Jombor Lor, Mlati). hides every option that is sold out, arrives too late for the start or leaves before the event ends (buffers: 90 min before start, 60 min after end; airport 150 and 120).
 
+the home page asks you to pick a trip first; a `?trip=` link goes straight to one, and the pick goes into the URL.
+
 when the sources give different hours for an event, the page uses the widest window (earliest start, latest end) and says so in `event.windowNote`. the direction opens on Going until the event starts, then on Return; a `?dir=` in the URL wins. the train, bus, shuttle and flight checkboxes are always visible.
 
 ## what is in the data
