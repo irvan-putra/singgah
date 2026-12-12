@@ -9,6 +9,7 @@
 :root{--bg:#fafaf7;--fg:#1d1d1b;--mut:#66665f;--card:#fff;--line:#dcdcd3;--acc:#0b6b4f;--bad:#a8321f;--warn:#8a5a00}
 @media(prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ececE6;--mut:#a0a09a;--card:#201f1d;--line:#38372f;--acc:#5fd0a5;--bad:#ff8d77;--warn:#e8b64c}}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,sans-serif;padding:14px;max-width:960px;margin-inline:auto}
 h1{font-size:1.4rem;margin:.2rem 0}h2{font-size:1.05rem;margin:1.4rem 0 .5rem}
 .mut{color:var(--mut);font-size:.9rem}
@@ -236,7 +237,7 @@ function renderPick(){
  $("pick-list").innerHTML=data.trips.map(t=>{const e=t.event;return `<li><button class="pickcard" data-id="${t.id}"><b>${e.name}</b><span>${dd(e.date)}, ${e.start}-${e.end} WIB</span><span>${e.place}</span></button></li>`}).join("");
  $("pick-list").querySelectorAll("button").forEach(b=>b.onclick=()=>{trip=data.trips.find(t=>t.id===b.dataset.id);$("trip").value=trip.id;dirTouched=false;filt.dir=defaultDir(trip);window.firstSync=true;render()});
 }
-function render(){
+function render(noSync){
  if(!trip){setChrome(false);renderPick();return}
  setChrome(true);
  $("head").innerHTML=`<div><b>${trip.event.name}</b>, ${dd(trip.event.date)} ${trip.event.start}-${trip.event.end} (WIB)<br><span class="mut">${trip.event.place}</span>${trip.event.windowNote?`<br><span class="mut">${trip.event.windowNote}</span>`:""}</div>`;
@@ -291,7 +292,7 @@ function render(){
  const excluded=trip.legs.length-legs.length, unverified=trip.legs.filter(l=>l.verified===false).length;
  $("count").textContent=ls.length+" options shown for this direction and transport selection. "+excluded+" rows excluded by the event-fit filter (sold out, arriving too late, or leaving too early); "+unverified+" options have unverified current prices/availability. Buffers: arrive at least 90 min (airport 150) before start, leave at least 60 min (airport 120) after the end. Tap a column heading to sort.";
  $("src").innerHTML=trip.sources.map(s=>`<li><a href="${s.url}">${s.label}</a></li>`).join("")+(trip.id==="pyjogja-dec-2026"?"<li>Progo 300 fare: a 4 Nov fare listing, also in the CNN list above.</li>":"");
- if(window.noPush){window.noPush=false}else if(window.syncURL)window.syncURL();
+ if(!noSync&&window.syncURL)window.syncURL();
 }
 fetch("data/trips.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
  data=d;const sel=$("trip");sel.innerHTML=d.trips.map(t=>`<option value="${t.id}">${t.title}</option>`).join("");
@@ -310,7 +311,7 @@ fetch("data/trips.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then
  readURL();
  window.go=()=>{const v=sel.value;trip=v?data.trips.find(t=>t.id===v):null;if(!trip){render();return}if(!dirTouched)filt.dir=defaultDir(trip);render()};
  sel.onchange=window.go;
- window.addEventListener("popstate",()=>{readURL();window.noPush=true;render()});
+ window.addEventListener("popstate",()=>{readURL();render(true)});
  render();
 }).catch(e=>{document.body.insertAdjacentText("afterbegin","Could not load data/trips.json: "+e)});
 </script>
