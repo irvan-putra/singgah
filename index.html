@@ -235,7 +235,7 @@ const CHROME=["tripwrap","head","ranges","h-transport","chips","mode-panel","sta
 function setChrome(on){CHROME.forEach(id=>{const e=$(id);if(e)e.hidden=!on});$("pick").hidden=on;if(!on){$("jogja-details").hidden=true;$("last-mile").hidden=true}}
 function renderPick(){
  $("pick-list").innerHTML=data.trips.map(t=>{const e=t.event;return `<li><button class="pickcard" data-id="${t.id}"><b>${e.name}</b><span>${dd(e.date)}, ${e.start}-${e.end} WIB</span><span>${e.place}</span></button></li>`}).join("");
- $("pick-list").querySelectorAll("button").forEach(b=>b.onclick=()=>{trip=data.trips.find(t=>t.id===b.dataset.id);$("trip").value=trip.id;dirTouched=false;filt.dir=defaultDir(trip);window.firstSync=true;render()});
+ $("pick-list").querySelectorAll("button").forEach(b=>b.onclick=()=>{trip=data.trips.find(t=>t.id===b.dataset.id);$("trip").value=trip.id;dirTouched=false;filt.dir=defaultDir(trip);window.pushNext=true;render()});
 }
 function render(noSync){
  if(!trip){setChrome(false);renderPick();return}
@@ -307,7 +307,7 @@ fetch("data/trips.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then
  window.syncURL=()=>{if(!trip)return;const q=new URLSearchParams();q.set("trip",trip.id);q.set("dir",filt.dir);
   if(filt.modes.length!==4)q.set("modes",filt.modes.length?filt.modes.join(","):"none");
   q.set("sort",sortKey);q.set("order",sortDir>0?"asc":"desc");
-  const u="?"+q.toString();if(u!==location.search){history[window.firstSync?"pushState":"replaceState"](null,"",u)}window.firstSync=true};
+  const u="?"+q.toString(),push=window.pushNext;window.pushNext=false;if(u!==location.search){history[push?"pushState":"replaceState"](null,"",u)}};
  readURL();
  window.go=()=>{const v=sel.value;trip=v?data.trips.find(t=>t.id===v):null;if(!trip){render();return}if(!dirTouched)filt.dir=defaultDir(trip);render()};
  sel.onchange=window.go;
