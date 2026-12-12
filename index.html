@@ -46,23 +46,33 @@ tr.cheapest td{background:color-mix(in srgb,var(--acc) 10%,transparent)}
 .jmap .ln{stroke-width:5;fill:none;stroke-linecap:round}.jmap .dot{fill:var(--card);stroke:var(--fg);stroke-width:3}
 .jmap text{fill:var(--fg);font-size:13px}.jmap .s{fill:var(--mut);font-size:11px}.jmap .dash{stroke-dasharray:2 9}
 a{color:var(--acc)}footer{margin:2rem 0 1rem;font-size:.85rem;color:var(--mut)}
+.picklist{list-style:none;padding:0;margin:.8rem 0;display:grid;gap:8px}
+.pickcard{display:block;width:100%;text-align:left;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;min-height:44px}
+.pickcard b{display:block;font-size:1.05rem;margin-bottom:2px}
+.pickcard span{display:block;color:var(--mut);font-size:.9rem}
+.pickcard:hover,.pickcard:focus-visible{border-color:var(--acc)}
 </style>
 </head>
 <body>
-<p><label>Trip <select id="trip"></select></label></p>
+<p id="tripwrap" hidden><label>Trip <select id="trip"></select></label></p>
+<section id="pick" hidden>
+<h1>Pick a trip</h1>
+<p class="mut">Choose an event to see the trains, buses, shuttles and flights that fit it.</p>
+<ul id="pick-list" class="picklist"></ul>
+</section>
 <div id="head"></div>
 <div class="ranges" id="ranges"></div>
 
 
-<h2>All transport</h2>
+<h2 id="h-transport">All transport</h2>
 <div class="chips" id="chips"></div>
 <div class="mode-panel" id="mode-panel"></div>
 <p class="mut" id="state"></p>
 <table id="tbl"><thead><tr id="hr"></tr></thead><tbody id="rows"></tbody></table>
 <p class="mut" id="count"></p>
 
-<h2>Sources</h2><ul id="src" class="mut"></ul>
-<p><a id="book" href="https://booking.kai.id/">Check trains on KAI Access (booking.kai.id)</a></p>
+<h2 id="h-sources">Sources</h2><ul id="src" class="mut"></ul>
+<p id="book-p"><a id="book" href="https://booking.kai.id/">Check trains on KAI Access (booking.kai.id)</a></p>
 
 <section id="jogja-details" hidden>
 <h2 id="jogja-map">Jogja map: from the bus drop-off to the venue</h2>
@@ -220,7 +230,15 @@ function renderMap(){const d=trip.jogjaMap,isPy=trip.id==="pyjogja-dec-2026";$("
 function renderLastMile(){const m=trip.lastMile;$("last-mile").hidden=!m;if(!m)return;
  $("last-mile-h").textContent=m.title||"Last mile to the venue";$("last-mile-intro").textContent=m.intro||"";
  $("last-mile-list").innerHTML=(m.items||[]).map(i=>`<li><b>${i.label}</b>: ${i.text}</li>`).join("");$("last-mile-taxi").textContent=m.taxi||""}
+const CHROME=["tripwrap","head","ranges","h-transport","chips","mode-panel","state","tbl","count","h-sources","src","book-p"];
+function setChrome(on){CHROME.forEach(id=>{const e=$(id);if(e)e.hidden=!on});$("pick").hidden=on;if(!on){$("jogja-details").hidden=true;$("last-mile").hidden=true}}
+function renderPick(){
+ $("pick-list").innerHTML=data.trips.map(t=>{const e=t.event;return `<li><button class="pickcard" data-id="${t.id}"><b>${e.name}</b><span>${dd(e.date)}, ${e.start}-${e.end} WIB</span><span>${e.place}</span></button></li>`}).join("");
+ $("pick-list").querySelectorAll("button").forEach(b=>b.onclick=()=>{trip=data.trips.find(t=>t.id===b.dataset.id);$("trip").value=trip.id;dirTouched=false;filt.dir=defaultDir(trip);window.firstSync=true;render()});
+}
 function render(){
+ if(!trip){setChrome(false);renderPick();return}
+ setChrome(true);
  $("head").innerHTML=`<div><b>${trip.event.name}</b>, ${dd(trip.event.date)} ${trip.event.start}-${trip.event.end} (WIB)<br><span class="mut">${trip.event.place}</span>${trip.event.windowNote?`<br><span class="mut">${trip.event.windowNote}</span>`:""}</div>`;
  $("book").href=trip.book||"#";
  renderMap();
@@ -282,14 +300,18 @@ fetch("data/trips.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then
   const all=["train","bus","shuttle","flight"];
   const m=q.get("modes");filt.modes=m===null?all.slice():m==="none"?[]:m.split(",").filter(x=>all.includes(x));
   const s=q.get("sort");sortKey=["train","dep","arr","price"].includes(s)?s:"price";sortDir=q.get("order")==="desc"?-1:1;
-  trip=data.trips.find(t=>t.id===sel.value)||data.trips[0];
+  trip=w?data.trips.find(t=>t.id===w):null;
+  if(!trip)return;
   const dq=q.get("dir");dirTouched=dq==="back"||dq==="out";filt.dir=dirTouched?dq:defaultDir(trip)};
- window.syncURL=()=>{const q=new URLSearchParams();q.set("trip",trip.id);q.set("dir",filt.dir);
+ window.syncURL=()=>{if(!trip)return;const q=new URLSearchParams();q.set("trip",trip.id);q.set("dir",filt.dir);
   if(filt.modes.length!==4)q.set("modes",filt.modes.length?filt.modes.join(","):"none");
   q.set("sort",sortKey);q.set("order",sortDir>0?"asc":"desc");
   const u="?"+q.toString();if(u!==location.search){history[window.firstSync?"pushState":"replaceState"](null,"",u)}window.firstSync=true};
- readURL();window.go=()=>{trip=data.trips.find(t=>t.id===sel.value)||data.trips[0];if(!dirTouched)filt.dir=defaultDir(trip);render()};sel.onchange=window.go;
- window.addEventListener("popstate",()=>{readURL();window.noPush=true;render()});window.go();
+ readURL();
+ window.go=()=>{const v=sel.value;trip=v?data.trips.find(t=>t.id===v):null;if(!trip){render();return}if(!dirTouched)filt.dir=defaultDir(trip);render()};
+ sel.onchange=window.go;
+ window.addEventListener("popstate",()=>{readURL();window.noPush=true;render()});
+ render();
 }).catch(e=>{document.body.insertAdjacentText("afterbegin","Could not load data/trips.json: "+e)});
 </script>
 </body>
