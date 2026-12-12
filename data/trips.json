@@ -3495,6 +3495,1105 @@
     "Cheapest buses are around Rp245k to Rp275k (Sari Indah on 13 Dec, DAMRI and Handoyo on 11 and 13 Dec); Sinar Jaya runs are now about Rp308k to Rp318k, then Kertajaya trains (Rp340k). Direct flights cost about Rp1.26M-1.9M each way, and the only direct that lands in time on event day is Lion Air 03:30 from CGK.",
     "Bus drop-off points differ by operator (Bungurasih, Medaeng, Kota Surabaya). Check the drop-off before buying, since each is a different distance from Jl. Semolowaru."
    ]
+  },
+  {
+   "id": "bancakan-jogjadevs-dec-2026",
+   "title": "jakarta to jogja for bancakan jogjadevs",
+   "event": {
+    "name": "Bancakan JogjaDevs 2026",
+    "date": "2026-12-19",
+    "start": "08:30",
+    "end": "17:00",
+    "place": "Universitas Teknologi Yogyakarta, Jl. Siliwangi, Jombor Lor, Sendangadi, Mlati, Sleman",
+    "note": "times in WIB. Free entry, registration (host approval) at https://reg.jogjadevs.org",
+    "windowNote": "Hours are the widest the sources give: the Luma header says 09:00-17:00, the Luma and registration description says 08.30-15.30, and the jogjadevs.org rundown starts at 08.00. The filter uses 08.30-17.00, so it never hides an option that could still work."
+   },
+   "status": "Live check 12 Dec 2026 11:40-11:46 WIB on tiket.com train and flight listings and Traveloka bus listings for 18, 19 and 20 Dec 2026. Train times match the 168railway GAPEKA 2026 timetable (valid from 1 Dec 2026). Prices are listing prices and change; seats are not guaranteed. Bus rows without a fresh listing are marked unverified. Nothing booked.",
+   "book": "https://booking.kai.id/",
+   "sources": [
+    {
+     "label": "Luma: Bancakan JogjaDevs 2026 (Sat 19 Dec, UTY Mlati)",
+     "url": "https://luma.com/y99gl57s"
+    },
+    {
+     "label": "Registration: reg.jogjadevs.org (same listing, host approval)",
+     "url": "https://reg.jogjadevs.org"
+    },
+    {
+     "label": "jogjadevs.org: date, venue, rundown",
+     "url": "https://jogjadevs.org"
+    },
+    {
+     "label": "tiket.com trains: Jakarta to Yogyakarta, 18 Dec 2026",
+     "url": "https://www.tiket.com/kereta-api/cari?d=Jakarta&dlabel=Jakarta%2B%28Semua%29&dt=CITY&a=Yogyakarta&alabel=Yogyakarta%2B%28Semua%29&at=CITY&date=2026-12-18&adult=1&child=0&infant=0&productType=train&sort=lowestPrice"
+    },
+    {
+     "label": "tiket.com trains: Yogyakarta to Jakarta, 19 Dec 2026",
+     "url": "https://www.tiket.com/kereta-api/cari?d=Yogyakarta&dlabel=Yogyakarta%2B%28Semua%29&dt=CITY&a=Jakarta&alabel=Jakarta%2B%28Semua%29&at=CITY&date=2026-12-19&adult=1&child=0&infant=0&productType=train&sort=lowestPrice"
+    },
+    {
+     "label": "tiket.com trains: Yogyakarta to Jakarta, 20 Dec 2026",
+     "url": "https://www.tiket.com/kereta-api/cari?d=Yogyakarta&dlabel=Yogyakarta%2B%28Semua%29&dt=CITY&a=Jakarta&alabel=Jakarta%2B%28Semua%29&at=CITY&date=2026-12-20&adult=1&child=0&infant=0&productType=train&sort=lowestPrice"
+    },
+    {
+     "label": "tiket.com flights: CGK to YIA, 18 Dec 2026",
+     "url": "https://www.tiket.com/flights/search?d=CGK&a=YIA&dType=AIRPORT&aType=AIRPORT&date=2026-12-18&adult=1&child=0&infant=0&class=economy&type=depart"
+    },
+    {
+     "label": "tiket.com flights: YIA to CGK, 19 Dec 2026",
+     "url": "https://www.tiket.com/flights/search?d=YIA&a=CGK&dType=AIRPORT&aType=AIRPORT&date=2026-12-19&adult=1&child=0&infant=0&class=economy&type=depart"
+    },
+    {
+     "label": "tiket.com flights: YIA to CGK, 20 Dec 2026",
+     "url": "https://www.tiket.com/flights/search?d=YIA&a=CGK&dType=AIRPORT&aType=AIRPORT&date=2026-12-20&adult=1&child=0&infant=0&class=economy&type=depart"
+    },
+    {
+     "label": "Going: Traveloka Jakarta to Yogyakarta, 18 Dec",
+     "url": "https://www.traveloka.com/id-id/bus-and-train/search?st=102813.107442&stn=Jakarta.Yogyakarta&stt=CITY_GEO.CITY_GEO&dt=18-12-2026.null&ps=1.0.0&tab=BUS&initialTab=BUS"
+    },
+    {
+     "label": "Return: Traveloka Yogyakarta to Jakarta, 19 Dec",
+     "url": "https://www.traveloka.com/id-id/bus-and-train/search?st=107442.102813&stn=Yogyakarta.Jakarta&stt=CITY_GEO.CITY_GEO&dt=19-12-2026.null&ps=1.0.0&tab=BUS&initialTab=BUS"
+    },
+    {
+     "label": "Going: tiket.com Jakarta to Jogja bus, 18 Dec",
+     "url": "https://www.tiket.com/bus-travel/search?origin=63d0b5bd2cbd5656536ba09f&destination=63d0b5bb2cbd5656536b9ec4&tripType=oneway&journeyType=depart&departureDate=2026-12-18&adult=1"
+    },
+    {
+     "label": "Return: tiket.com Jogja to Jakarta bus, 19 Dec",
+     "url": "https://www.tiket.com/bus-travel/search?origin=63d0b5bb2cbd5656536b9ec4&destination=63d0b5bd2cbd5656536ba09f&tripType=oneway&journeyType=depart&departureDate=2026-12-19&adult=1"
+    },
+    {
+     "label": "168railway: GAPEKA 2026 timetable (valid from 1 Dec 2026)",
+     "url": "https://168railway.com/gapeka-2026/"
+    },
+    {
+     "label": "OSRM and OpenStreetMap: road distances to UTY (read 12 Dec 2026)",
+     "url": "https://router.project-osrm.org/"
+    },
+    {
+     "label": "Kepgub DIY 419/KEP/2023 app-car limits, via hargabbmhariini.com",
+     "url": "https://hargabbmhariini.com/tarif-ojol/"
+    }
+   ],
+   "legs": [
+    {
+     "id": "senja196-18",
+     "dir": "out",
+     "train": "Senja Utama Yogyakarta 196",
+     "class": "Economy",
+     "from": "Pasarsenen",
+     "to": "Yogyakarta",
+     "depDate": "2026-12-18",
+     "dep": "18:50",
+     "arrDate": "2026-12-19",
+     "arr": "02:27",
+     "price": 420000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Economy (Subclass CD) Rp420.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Overnight, the cheapest train that still lands before the 07:00 cut-off. Sleep on the train.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "bogowonto192-18",
+     "dir": "out",
+     "train": "Bogowonto 192",
+     "class": "Economy / Executive",
+     "from": "Pasarsenen",
+     "to": "Lempuyangan",
+     "depDate": "2026-12-18",
+     "dep": "17:45",
+     "arrDate": "2026-12-19",
+     "arr": "01:41",
+     "price": 430000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Economy (Subclass CD) Rp430.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Overnight, arrives 01:41. Four and a half hours before the earliest start.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "argolawu14-18",
+     "dir": "out",
+     "train": "Argo Lawu 14",
+     "class": "Executive",
+     "from": "Gambir",
+     "to": "Yogyakarta",
+     "depDate": "2026-12-18",
+     "dep": "20:30",
+     "arrDate": "2026-12-19",
+     "arr": "02:48",
+     "price": 865000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Executive (Subclass AD) Rp865.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Overnight from Gambir. Arrives 02:48.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "manahan62-18",
+     "dir": "out",
+     "train": "Manahan 62",
+     "class": "Executive",
+     "from": "Gambir",
+     "to": "Yogyakarta",
+     "depDate": "2026-12-18",
+     "dep": "22:35",
+     "arrDate": "2026-12-19",
+     "arr": "05:40",
+     "price": 815000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Executive (Subclass AD) Rp815.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Overnight, arrives 05:40, an hour before the 07:00 cut-off.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "ka7006-18",
+     "dir": "out",
+     "train": "Ka Tambahan Gmr Yk 7006",
+     "class": "Executive",
+     "from": "Gambir",
+     "to": "Yogyakarta",
+     "depDate": "2026-12-18",
+     "dep": "22:50",
+     "arrDate": "2026-12-19",
+     "arr": "06:22",
+     "price": 750000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Executive (Subclass AD) Rp750.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Extra train for the holiday period (Ka Tambahan). Arrives 06:22, 38 min before the cut-off.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "taksaka34-18",
+     "dir": "out",
+     "train": "Taksaka 34",
+     "class": "Executive",
+     "from": "Gambir",
+     "to": "Yogyakarta",
+     "depDate": "2026-12-18",
+     "dep": "22:00",
+     "arrDate": "2026-12-19",
+     "arr": "04:22",
+     "price": null,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: all subclasses sold out at the check time; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Regular executive gone for 18 Dec; only Taksaka Luxury 34L is open.",
+     "note": "The usual overnight pick is sold out on 18 Dec. The luxury car is a separate row.",
+     "mode": "train",
+     "verified": true,
+     "soldOut": true
+    },
+    {
+     "id": "taksaka34l-18",
+     "dir": "out",
+     "train": "Taksaka Luxury 34L",
+     "class": "Luxury",
+     "from": "Gambir",
+     "to": "Yogyakarta",
+     "depDate": "2026-12-18",
+     "dep": "22:00",
+     "arrDate": "2026-12-19",
+     "arr": "04:22",
+     "price": 1665000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Executive (Subclass AD), Luxury car Rp1.665.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "The only Taksaka 34 seat left on 18 Dec. About four times the price of the economy trains.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "progo300-18",
+     "dir": "out",
+     "train": "Progo 300",
+     "class": "Economy",
+     "from": "Pasarsenen",
+     "to": "Lempuyangan",
+     "depDate": "2026-12-18",
+     "dep": "23:45",
+     "arrDate": "2026-12-19",
+     "arr": "07:24",
+     "price": null,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: all subclasses sold out at the check time; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Even with seats it lands 07:24, after the 07:00 cut-off.",
+     "note": "Sold out on 18 Dec. If it comes back, it still arrives too late for the buffer.",
+     "mode": "train",
+     "verified": true,
+     "soldOut": true
+    },
+    {
+     "id": "jayakarta290-18",
+     "dir": "out",
+     "train": "Jayakarta 290",
+     "class": "Economy",
+     "from": "Pasarsenen",
+     "to": "Lempuyangan",
+     "depDate": "2026-12-18",
+     "dep": "17:15",
+     "arrDate": "2026-12-19",
+     "arr": "00:45",
+     "price": null,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: all subclasses sold out at the check time; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026).",
+     "note": "Sold out on 18 Dec. It was the cheap pick on 4 Dec, so check again before giving up on it.",
+     "mode": "train",
+     "verified": true,
+     "soldOut": true
+    },
+    {
+     "id": "gajayana80f-18",
+     "dir": "out",
+     "train": "Gajayana Fakultatif 80F",
+     "class": "Economy",
+     "from": "Gambir",
+     "to": "Yogyakarta",
+     "depDate": "2026-12-18",
+     "dep": "00:05",
+     "arrDate": "2026-12-18",
+     "arr": "07:28",
+     "price": 425000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Economy (Subclass CD) Rp425.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Leaves 00:05 on 18 Dec and lands 07:28 the same morning, so it is a day-before option: budget a hotel night.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "borobudur78f-18",
+     "dir": "out",
+     "train": "Borobudur 78F",
+     "class": "Economy",
+     "from": "Gambir",
+     "to": "Lempuyangan",
+     "depDate": "2026-12-18",
+     "dep": "05:10",
+     "arrDate": "2026-12-18",
+     "arr": "12:32",
+     "price": 420000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Economy (Subclass CD) Rp420.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Daytime on 18 Dec, so it needs a hotel night.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "batavia126-18",
+     "dir": "out",
+     "train": "Batavia 126",
+     "class": "Economy",
+     "from": "Gambir",
+     "to": "Yogyakarta",
+     "depDate": "2026-12-18",
+     "dep": "09:40",
+     "arrDate": "2026-12-18",
+     "arr": "17:04",
+     "price": 480000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Economy (Subclass CD) Rp480.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Daytime on 18 Dec, needs a hotel night.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "taksaka30-18",
+     "dir": "out",
+     "train": "Taksaka 30",
+     "class": "Executive",
+     "from": "Gambir",
+     "to": "Yogyakarta",
+     "depDate": "2026-12-18",
+     "dep": "13:00",
+     "arrDate": "2026-12-18",
+     "arr": "19:21",
+     "price": 765000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Executive (Subclass AD) Rp765.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Daytime on 18 Dec, needs a hotel night.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "manahan60-18",
+     "dir": "out",
+     "train": "Manahan 60",
+     "class": "Executive",
+     "from": "Gambir",
+     "to": "Yogyakarta",
+     "depDate": "2026-12-18",
+     "dep": "10:35",
+     "arrDate": "2026-12-18",
+     "arr": "17:31",
+     "price": 815000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Executive (Subclass AD) Rp815.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Daytime on 18 Dec, needs a hotel night.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "sa685-18",
+     "mode": "bus",
+     "dir": "out",
+     "train": "Sumber Alam 685",
+     "class": "Seat-28",
+     "from": "Agen Sumber Alam Pondok Pinang",
+     "to": "Sumber Alam Temon (Kulon Progo)",
+     "depDate": "2026-12-18",
+     "dep": "18:25",
+     "arrDate": "2026-12-19",
+     "arr": "06:20",
+     "price": 170000,
+     "priceMax": null,
+     "verified": true,
+     "priceNote": "Traveloka listing, read 12 Dec 2026 11:44 WIB for the date shown. Rp170.000, seat-28 bus, 18 Des 2026, boarding Agen Sumber Alam Pondok Pinang.",
+     "note": "Cheapest way there. The 06:20 Temon drop is 44 km from UTY, so with a car you reach the venue about 07:25, 25 min past the 07:00 arrival buffer. The Gamping drop (06:50) is the closest to the venue.",
+     "variants": [
+      {
+       "from": "Agen Sumber Alam Pondok Pinang",
+       "to": "Agen Sumber Alam Sentolo",
+       "dep": "18:25",
+       "arr": "06:35",
+       "note": "Drop 06:35, 22 km from UTY."
+      },
+      {
+       "from": "Agen Sumber Alam Pondok Pinang",
+       "to": "Agen Sumber Alam Pedes",
+       "dep": "18:25",
+       "arr": "06:44",
+       "note": "Drop 06:44."
+      },
+      {
+       "from": "Agen Sumber Alam Pondok Pinang",
+       "to": "Agen Sumber Alam Gamping",
+       "dep": "18:25",
+       "arr": "06:50",
+       "note": "Closest drop to UTY: 8.4 km, so about 06:50 plus a 20 min ride."
+      },
+      {
+       "from": "Agen Sumber Alam Pondok Pinang",
+       "to": "Terminal Giwangan",
+       "dep": "18:25",
+       "arr": "07:00",
+       "note": "18.3 km from UTY."
+      },
+      {
+       "from": "Agen Sumber Alam Pondok Pinang",
+       "to": "Pool Sumber Alam Yogyakarta",
+       "dep": "18:25",
+       "arr": "07:05",
+       "note": "Pool at Ringroad Selatan."
+      },
+      {
+       "from": "Terminal Bus Pasar Minggu",
+       "to": "Sumber Alam Temon",
+       "dep": "18:45",
+       "arr": "06:20",
+       "note": "Same bus from Pasar Minggu, 20 min later, same Rp170.000 and same drop-offs."
+      }
+     ]
+    },
+    {
+     "id": "agramas-exec-18",
+     "mode": "bus",
+     "dir": "out",
+     "train": "Agramas Executive",
+     "class": "Executive",
+     "from": "Kapuk",
+     "to": "Gamping (Jogja)",
+     "depDate": "2026-12-18",
+     "dep": "05:25",
+     "arrDate": "2026-12-18",
+     "arr": "17:45",
+     "price": 311699,
+     "priceMax": null,
+     "verified": true,
+     "priceNote": "tiket.com bus listing, read 12 Dec 2026 11:42 WIB for 18 Dec: IDR 311.699 (list IDR 334.800) after the 12.12 promo.",
+     "note": "Daytime run on 18 Dec, about 12 h, so it needs a hotel night. Drops at Gamping 17:45, Giwangan 17:35, Ringroad 17:55 or Jombor 18:00.",
+     "arrDisplay": "17:45",
+     "variants": [
+      {
+       "from": "Kapuk",
+       "to": "Terminal Giwangan",
+       "dep": "05:25",
+       "arr": "17:35",
+       "note": "Same bus."
+      },
+      {
+       "from": "Kapuk",
+       "to": "Jalan Ringroad",
+       "dep": "05:25",
+       "arr": "17:55",
+       "note": "Same bus."
+      },
+      {
+       "from": "Kapuk",
+       "to": "Terminal Jombor",
+       "dep": "05:25",
+       "arr": "18:00",
+       "note": "Jombor is 1.5 km from UTY."
+      },
+      {
+       "from": "Cengkareng",
+       "to": "Gamping (Jogja)",
+       "dep": "05:27",
+       "arr": "17:45",
+       "note": "Also boards at Cengkareng."
+      }
+     ]
+    },
+    {
+     "id": "annura-2115-18",
+     "mode": "bus",
+     "dir": "out",
+     "train": "Annura Executive 21:15",
+     "class": "Executive",
+     "from": "Terminal Pulo Gebang",
+     "to": "Jombor (Yogyakarta)",
+     "depDate": "2026-12-18",
+     "dep": "21:15",
+     "arrDate": "2026-12-19",
+     "arr": "05:00",
+     "price": 284601,
+     "priceMax": null,
+     "verified": false,
+     "priceNote": "Not rechecked for 18 Dec: the 12 Dec Traveloka list showed no Annura row for that date. Price is the 4 Dec tiket.com listing (IDR 284.601, list IDR 285.600).",
+     "note": "Carried from the 4 Dec check, so confirm it runs on 18 Dec. Jombor at 05:00 is 1.5 km from the venue."
+    },
+    {
+     "id": "shuttle-out-18",
+     "mode": "shuttle",
+     "dir": "out",
+     "train": "Travel shuttle (door to door)",
+     "class": "Door to door",
+     "from": "Jakarta (pickup)",
+     "to": "Yogyakarta (drop-off)",
+     "depDate": "2026-12-18",
+     "dep": "19:00",
+     "arrDate": "2026-12-19",
+     "arr": "07:00",
+     "price": 407001,
+     "priceMax": null,
+     "verified": false,
+     "priceNote": "Not rechecked for 18 Dec: the 12 Dec Traveloka bus list showed no shuttle rows for that date. Price is the 26 Nov tiket.com listing (BASS Trans, IDR 407.001).",
+     "note": "Carried from the 26 Nov check: 18:30 Pasar Rebo, 19:00 Kelapa Gading or 21:00 Jatiwaringin, Kota Yogyakarta 07:00. Confirm the pickup before relying on it."
+    },
+    {
+     "id": "fly-out-18",
+     "mode": "flight",
+     "dir": "out",
+     "train": "Flight Jakarta (CGK) to YIA",
+     "class": "Economy, direct",
+     "from": "CGK",
+     "to": "YIA",
+     "depDate": "2026-12-18",
+     "dep": "08:30",
+     "arrDate": "2026-12-18",
+     "arr": "09:40",
+     "price": 1243780,
+     "priceMax": 1491520,
+     "verified": true,
+     "priceNote": "tiket.com flight listing, checked live 12 Dec 2026 11:41 WIB for 18 Dec: CGK to YIA direct IDR 1.243.780 to 1.491.520. Lowest is Super Air Jet 08:30-09:40 with 10 kg baggage.",
+     "note": "Day before the event, so budget a hotel night and the YIA to Mlati transfer (48 km)."
+    },
+    {
+     "id": "senjasolo183-19",
+     "dir": "back",
+     "train": "Senja Utama Solo 183",
+     "class": "Economy / Executive",
+     "from": "Yogyakarta",
+     "to": "Pasarsenen",
+     "depDate": "2026-12-19",
+     "dep": "18:58",
+     "arrDate": "2026-12-20",
+     "arr": "02:32",
+     "price": 430000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Economy (Subclass CB) Rp430.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "First train that clears the 60 min buffer after a 17:00 finish.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "jayakarta289-19",
+     "dir": "back",
+     "train": "Jayakarta 289",
+     "class": "Economy",
+     "from": "Lempuyangan",
+     "to": "Pasarsenen",
+     "depDate": "2026-12-19",
+     "dep": "19:05",
+     "arrDate": "2026-12-20",
+     "arr": "03:11",
+     "price": 330000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Economy (Subclass CB) Rp330.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Cheapest ride home on 19 Dec. Home 03:11.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "gajahwong193-19",
+     "dir": "back",
+     "train": "Gajahwong 193",
+     "class": "Economy / Executive",
+     "from": "Lempuyangan",
+     "to": "Jatinegara",
+     "depDate": "2026-12-19",
+     "dep": "20:50",
+     "arrDate": "2026-12-20",
+     "arr": "05:06",
+     "price": 350000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Economy (Subclass CB) Rp350.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Overnight to Jatinegara, 05:06.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "gajayana49-19",
+     "dir": "back",
+     "train": "Gajayana 49",
+     "class": "Executive",
+     "from": "Yogyakarta",
+     "to": "Gambir",
+     "depDate": "2026-12-19",
+     "dep": "20:42",
+     "arrDate": "2026-12-20",
+     "arr": "03:26",
+     "price": 735000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Executive (Subclass AB) Rp735.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Overnight to Gambir.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "argo15-19",
+     "dir": "back",
+     "train": "Argo Dwipangga 15",
+     "class": "Executive",
+     "from": "Yogyakarta",
+     "to": "Gambir",
+     "depDate": "2026-12-19",
+     "dep": "21:15",
+     "arrDate": "2026-12-20",
+     "arr": "03:35",
+     "price": 765000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Executive (Subclass AB) Rp765.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Overnight to Gambir.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "taksaka31-19",
+     "dir": "back",
+     "train": "Taksaka 31",
+     "class": "Executive",
+     "from": "Yogyakarta",
+     "to": "Gambir",
+     "depDate": "2026-12-19",
+     "dep": "21:40",
+     "arrDate": "2026-12-20",
+     "arr": "04:02",
+     "price": 715000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Executive (Subclass AB) Rp715.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "The usual overnight home. Gambir 04:02.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "singasari149-19",
+     "dir": "back",
+     "train": "Singasari 149",
+     "class": "Executive",
+     "from": "Lempuyangan",
+     "to": "Pasarsenen",
+     "depDate": "2026-12-19",
+     "dep": "21:45",
+     "arrDate": "2026-12-20",
+     "arr": "05:28",
+     "price": 620000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Executive (Subclass AB), only class open Rp620.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Last departure that still gets home before dawn.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "senja195-19",
+     "dir": "back",
+     "train": "Senja Utama Yogyakarta 195",
+     "class": "Economy / Executive",
+     "from": "Yogyakarta",
+     "to": "Pasarsenen",
+     "depDate": "2026-12-19",
+     "dep": "17:50",
+     "arrDate": "2026-12-20",
+     "arr": "01:26",
+     "price": 380000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Economy (Subclass CB) Rp380.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Leaves 50 min after the widest end (17:00), inside the 60 min buffer, so the filter hides it. Tight from Mlati to Tugu.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "borobudur77f-19",
+     "dir": "back",
+     "train": "Borobudur 77F",
+     "class": "Economy / Executive",
+     "from": "Lempuyangan",
+     "to": "Gambir",
+     "depDate": "2026-12-19",
+     "dep": "16:20",
+     "arrDate": "2026-12-20",
+     "arr": "00:18",
+     "price": 380000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Economy (Subclass CB) Rp380.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Leaves 16:20, before the event can end. Hidden by the filter; shown so the cheap fare is on the page.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "taksaka33-19",
+     "dir": "back",
+     "train": "Taksaka 33",
+     "class": "Executive",
+     "from": "Yogyakarta",
+     "to": "Gambir",
+     "depDate": "2026-12-19",
+     "dep": "15:40",
+     "arrDate": "2026-12-19",
+     "arr": "22:00",
+     "price": 715000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Executive (Subclass AB) Rp715.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Leaves 15:40, before the event can end. Hidden by the filter.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "sa-return-19",
+     "dir": "back",
+     "train": "Sumber Alam",
+     "class": "Seat-28",
+     "from": "Pool Sumber Alam Yogyakarta",
+     "to": "Agen Sumber Alam Pondok Pinang",
+     "depDate": "2026-12-19",
+     "dep": "15:00",
+     "arrDate": "2026-12-20",
+     "arr": "02:20",
+     "price": 170000,
+     "priceMax": null,
+     "priceNote": "Traveloka listing, read 12 Dec 2026 11:44 WIB for Sat 19 Dec: Rp170.000, seat-28 bus.",
+     "note": "Every 19 Dec Sumber Alam departure in the list leaves 15:00-15:30, before a 17:00 finish, so the filter hides them. On 5 Dec this operator had 17:40, 17:45 and 18:20 runs; none showed for 19 Dec.",
+     "mode": "bus",
+     "verified": true,
+     "variants": [
+      {
+       "from": "Terminal Jombor",
+       "to": "Agen Sumber Alam Pondok Pinang",
+       "dep": "15:01",
+       "arr": "02:20",
+       "note": "1.5 km from UTY."
+      },
+      {
+       "from": "Terminal Giwangan",
+       "to": "Agen Sumber Alam Pondok Pinang",
+       "dep": "15:15",
+       "arr": "02:20",
+       "note": ""
+      },
+      {
+       "from": "Agen Sumber Alam Dongkelan",
+       "to": "Agen Sumber Alam Pondok Pinang",
+       "dep": "15:17",
+       "arr": "02:20",
+       "note": ""
+      },
+      {
+       "from": "Agen Sumber Alam Gamping",
+       "to": "Agen Sumber Alam Pondok Pinang",
+       "dep": "15:20",
+       "arr": "02:20",
+       "note": ""
+      },
+      {
+       "from": "Pool Sumber Alam Yogyakarta",
+       "to": "PO Sumber Alam Terminal Kampung Rambutan",
+       "dep": "15:00",
+       "arr": "03:40",
+       "note": "Seat-40 bus, later Jakarta drop."
+      }
+     ]
+    },
+    {
+     "id": "sinarjaya1615-19",
+     "dir": "back",
+     "train": "Sinar Jaya Executive",
+     "class": "Executive Leg Rest",
+     "from": "Agen Sinar Jaya Terminal Jombor",
+     "to": "Sinar Jaya Mampang",
+     "depDate": "2026-12-19",
+     "dep": "16:15",
+     "arrDate": "2026-12-20",
+     "arr": "03:00",
+     "price": 223250,
+     "priceMax": null,
+     "priceNote": "Traveloka listing, read 12 Dec 2026 11:44 WIB for 19 Dec: Rp223.250, Executive Leg Rest.",
+     "note": "Leaves 16:15, before the event can end. Hidden by the filter.",
+     "mode": "bus",
+     "verified": true
+    },
+    {
+     "id": "damri1800-19",
+     "dir": "back",
+     "train": "DAMRI Bisnis",
+     "class": "Bisnis",
+     "from": "Stasiun DAMRI Yogyakarta (Tugu area)",
+     "to": "Stasiun DAMRI Kemayoran",
+     "depDate": "2026-12-19",
+     "dep": "18:00",
+     "arrDate": "2026-12-20",
+     "arr": "04:00",
+     "price": 180000,
+     "priceMax": null,
+     "priceNote": "Traveloka listing, read 12 Dec 2026 11:44 WIB for 19 Dec: Rp180.000, DAMRI Bisnis, 10 h.",
+     "note": "Cheapest bus that still leaves after the widest end. Tugu area to the venue is 7.5 km.",
+     "mode": "bus",
+     "verified": true,
+     "variants": [
+      {
+       "from": "Terminal Prambanan Sleman",
+       "to": "Stasiun DAMRI Kemayoran",
+       "dep": "18:20",
+       "arr": "04:00",
+       "note": "Also picks up at Prambanan, 18:20."
+      }
+     ]
+    },
+    {
+     "id": "handoyo1800-19",
+     "dir": "back",
+     "train": "Handoyo Executive",
+     "class": "Executive",
+     "from": "Terminal Jombor",
+     "to": "Pool Handoyo Pulo Gadung",
+     "depDate": "2026-12-19",
+     "dep": "18:00",
+     "arrDate": "2026-12-20",
+     "arr": "04:00",
+     "price": 260000,
+     "priceMax": null,
+     "priceNote": "Not rechecked for 19 Dec: the 12 Dec Traveloka list showed no Handoyo row. Price is the 5 Dec listing.",
+     "note": "Carried from the 5 Dec check, so confirm before relying on it. Jombor is 1.5 km from the venue.",
+     "mode": "bus",
+     "verified": false
+    },
+    {
+     "id": "agramas1800-19",
+     "dir": "back",
+     "train": "Agra Mas Executive",
+     "class": "Executive",
+     "from": "Terminal Jombor",
+     "to": "Terminal Bus Pulo Gebang",
+     "depDate": "2026-12-19",
+     "dep": "18:00",
+     "arrDate": "2026-12-20",
+     "arr": "04:10",
+     "price": 260000,
+     "priceMax": null,
+     "priceNote": "Not rechecked for 19 Dec: the 12 Dec Traveloka list showed no Agra Mas evening row. Price is the 5 Dec listing.",
+     "note": "Carried from the 5 Dec check, so confirm before relying on it.",
+     "mode": "bus",
+     "verified": false
+    },
+    {
+     "id": "fajar197-20",
+     "dir": "back",
+     "train": "Fajar Utama Yogyakarta 197",
+     "class": "Economy / Executive",
+     "from": "Yogyakarta",
+     "to": "Pasarsenen",
+     "depDate": "2026-12-20",
+     "dep": "07:00",
+     "arrDate": "2026-12-20",
+     "arr": "14:51",
+     "price": 420000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Economy (Subclass CD) Rp420.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Sunday morning, after a hotel night.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "jayakarta289-20",
+     "dir": "back",
+     "train": "Jayakarta 289",
+     "class": "Economy",
+     "from": "Lempuyangan",
+     "to": "Pasarsenen",
+     "depDate": "2026-12-20",
+     "dep": "19:05",
+     "arrDate": "2026-12-20",
+     "arr": "03:11",
+     "price": 360000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Economy (Subclass CD) Rp360.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Sunday night, after a hotel night.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "taksaka31-20",
+     "dir": "back",
+     "train": "Taksaka 31",
+     "class": "Executive",
+     "from": "Yogyakarta",
+     "to": "Gambir",
+     "depDate": "2026-12-20",
+     "dep": "21:40",
+     "arrDate": "2026-12-20",
+     "arr": "04:02",
+     "price": 765000,
+     "priceMax": null,
+     "priceNote": "tiket.com train listing, checked live 12 Dec 2026 11:40-11:46 WIB: cheapest open class Executive (Subclass AD) Rp765.000; schedule matches 168railway GAPEKA 2026 (valid from 1 Dec 2026). Listing price, KAI may differ slightly.",
+     "note": "Sunday night, after a hotel night.",
+     "mode": "train",
+     "verified": true
+    },
+    {
+     "id": "fly-back-19",
+     "dir": "back",
+     "train": "Flight YIA to Jakarta (CGK)",
+     "class": "Economy, direct",
+     "from": "YIA",
+     "to": "CGK",
+     "depDate": "2026-12-19",
+     "dep": "17:45",
+     "arrDate": "2026-12-19",
+     "arr": "18:55",
+     "price": 1250036,
+     "priceMax": 1448936,
+     "priceNote": "tiket.com flight listing, checked live 12 Dec 2026 11:41 WIB for 19 Dec: YIA to CGK direct IDR 1.250.036 to 1.448.936. Lowest is Super Air Jet 17:45-18:55 with 10 kg baggage.",
+     "note": "Cheapest return fare, but it leaves 17:45, inside the 120 min flight buffer after a 17:00 finish, so the filter hides it.",
+     "mode": "flight",
+     "verified": true
+    },
+    {
+     "id": "fly-back-19b",
+     "dir": "back",
+     "train": "Flight YIA to Jakarta (CGK), 20:00",
+     "class": "Economy, direct",
+     "from": "YIA",
+     "to": "CGK",
+     "depDate": "2026-12-19",
+     "dep": "20:00",
+     "arrDate": "2026-12-19",
+     "arr": "21:10",
+     "price": 1448936,
+     "priceMax": null,
+     "priceNote": "tiket.com flight listing, checked live 12 Dec 2026 11:41 WIB for 19 Dec: Batik Air 20:00-21:10, IDR 1.448.936, 20 kg baggage.",
+     "note": "The earliest return flight that clears the buffer. Airport transfer at both ends is extra.",
+     "mode": "flight",
+     "verified": true
+    }
+   ],
+   "combos": [
+    {
+     "id": "A",
+     "name": "A: overnight train out",
+     "legs": [
+      "senja196-18",
+      "bogowonto192-18",
+      "argolawu14-18",
+      "manahan62-18",
+      "ka7006-18",
+      "taksaka34-18",
+      "taksaka34l-18",
+      "progo300-18",
+      "jayakarta290-18",
+      "gajayana80f-18",
+      "borobudur78f-18",
+      "batavia126-18",
+      "taksaka30-18",
+      "manahan60-18"
+     ],
+     "note": "Cheapest out at the 12 Dec check: Senja Utama Yk 196, Rp420k, arrives 02:27.",
+     "buy": [
+      {
+       "label": "KAI Access: booking.kai.id (official)",
+       "url": "https://booking.kai.id/"
+      },
+      {
+       "label": "tiket.com trains: Jakarta to Yogyakarta, 18 Dec",
+       "url": "https://www.tiket.com/kereta-api/cari?d=Jakarta&dlabel=Jakarta%2B%28Semua%29&dt=CITY&a=Yogyakarta&alabel=Yogyakarta%2B%28Semua%29&at=CITY&date=2026-12-18&adult=1&child=0&infant=0&productType=train&sort=lowestPrice"
+      }
+     ],
+     "buyNote": "KAI Access is the official site; the tiket.com link is a live search for 18 Dec."
+    },
+    {
+     "id": "B",
+     "name": "B: overnight train back",
+     "legs": [
+      "senjasolo183-19",
+      "jayakarta289-19",
+      "gajahwong193-19",
+      "gajayana49-19",
+      "argo15-19",
+      "taksaka31-19",
+      "singasari149-19",
+      "senja195-19",
+      "borobudur77f-19",
+      "taksaka33-19",
+      "fajar197-20",
+      "jayakarta289-20",
+      "taksaka31-20"
+     ],
+     "note": "Cheapest back: Jayakarta 289, Rp330k from Lempuyangan 19:05.",
+     "buy": [
+      {
+       "label": "KAI Access: booking.kai.id (official)",
+       "url": "https://booking.kai.id/"
+      },
+      {
+       "label": "tiket.com trains: Yogyakarta to Jakarta, 19 Dec",
+       "url": "https://www.tiket.com/kereta-api/cari?d=Yogyakarta&dlabel=Yogyakarta%2B%28Semua%29&dt=CITY&a=Jakarta&alabel=Jakarta%2B%28Semua%29&at=CITY&date=2026-12-19&adult=1&child=0&infant=0&productType=train&sort=lowestPrice"
+      },
+      {
+       "label": "tiket.com trains: Yogyakarta to Jakarta, 20 Dec",
+       "url": "https://www.tiket.com/kereta-api/cari?d=Yogyakarta&dlabel=Yogyakarta%2B%28Semua%29&dt=CITY&a=Jakarta&alabel=Jakarta%2B%28Semua%29&at=CITY&date=2026-12-20&adult=1&child=0&infant=0&productType=train&sort=lowestPrice"
+      }
+     ],
+     "buyNote": "KAI Access is the official site; the tiket.com links are live searches for 19 and 20 Dec."
+    },
+    {
+     "id": "C",
+     "name": "C: bus and shuttle out",
+     "legs": [
+      "sa685-18",
+      "agramas-exec-18",
+      "annura-2115-18",
+      "shuttle-out-18"
+     ],
+     "note": "Sumber Alam 18:25 at Rp170k is the cheapest way there.",
+     "buy": [
+      {
+       "label": "Going: Traveloka Jakarta to Yogyakarta, 18 Dec",
+       "url": "https://www.traveloka.com/id-id/bus-and-train/search?st=102813.107442&stn=Jakarta.Yogyakarta&stt=CITY_GEO.CITY_GEO&dt=18-12-2026.null&ps=1.0.0&tab=BUS&initialTab=BUS"
+      },
+      {
+       "label": "Going: tiket.com Jakarta to Jogja bus, 18 Dec",
+       "url": "https://www.tiket.com/bus-travel/search?origin=63d0b5bd2cbd5656536ba09f&destination=63d0b5bb2cbd5656536b9ec4&tripType=oneway&journeyType=depart&departureDate=2026-12-18&adult=1"
+      }
+     ],
+     "buyNote": "Marketplace listings, not the operator's own page. Check the pickup, drop-off and time before paying."
+    },
+    {
+     "id": "D",
+     "name": "D: bus back",
+     "legs": [
+      "sa-return-19",
+      "sinarjaya1615-19",
+      "damri1800-19",
+      "handoyo1800-19",
+      "agramas1800-19"
+     ],
+     "note": "DAMRI 18:00 at Rp180k is the cheapest bus that clears a 17:00 finish.",
+     "buy": [
+      {
+       "label": "Return: Traveloka Yogyakarta to Jakarta, 19 Dec",
+       "url": "https://www.traveloka.com/id-id/bus-and-train/search?st=107442.102813&stn=Yogyakarta.Jakarta&stt=CITY_GEO.CITY_GEO&dt=19-12-2026.null&ps=1.0.0&tab=BUS&initialTab=BUS"
+      },
+      {
+       "label": "Return: tiket.com Jogja to Jakarta bus, 19 Dec",
+       "url": "https://www.tiket.com/bus-travel/search?origin=63d0b5bb2cbd5656536b9ec4&destination=63d0b5bd2cbd5656536ba09f&tripType=oneway&journeyType=depart&departureDate=2026-12-19&adult=1"
+      }
+     ],
+     "buyNote": "Marketplace listings. The Sumber Alam runs on 19 Dec all leave 15:00-15:30."
+    },
+    {
+     "id": "E",
+     "name": "E: fly out",
+     "legs": [
+      "fly-out-18"
+     ],
+     "note": "Cheapest out: Super Air Jet 08:30, Rp1.243.780 on 18 Dec.",
+     "buy": [
+      {
+       "label": "Going: tiket.com CGK to YIA, 18 Dec",
+       "url": "https://www.tiket.com/flights/search?d=CGK&a=YIA&dType=AIRPORT&aType=AIRPORT&date=2026-12-18&adult=1&child=0&infant=0&class=economy&type=depart"
+      }
+     ],
+     "buyNote": "Date-specific economy search."
+    },
+    {
+     "id": "F",
+     "name": "F: fly back",
+     "legs": [
+      "fly-back-19",
+      "fly-back-19b"
+     ],
+     "note": "Cheapest back that clears the buffer: Batik Air 20:00, Rp1.448.936 on 19 Dec.",
+     "buy": [
+      {
+       "label": "Return: tiket.com YIA to CGK, 19 Dec",
+       "url": "https://www.tiket.com/flights/search?d=YIA&a=CGK&dType=AIRPORT&aType=AIRPORT&date=2026-12-19&adult=1&child=0&infant=0&class=economy&type=depart"
+      },
+      {
+       "label": "Return: tiket.com YIA to CGK, 20 Dec",
+       "url": "https://www.tiket.com/flights/search?d=YIA&a=CGK&dType=AIRPORT&aType=AIRPORT&date=2026-12-20&adult=1&child=0&infant=0&class=economy&type=depart"
+      }
+     ],
+     "buyNote": "Date-specific economy searches."
+    }
+   ],
+   "tips": [
+    "Cheapest pair at the 12 Dec check: Senja Utama Yk 196 out on 18 Dec (Rp420k, arrives 02:27) and Jayakarta 289 back on 19 Dec (Rp330k), about Rp750k with no hotel.",
+    "Taksaka 34, Progo 300, Jayakarta 290 and Gajayana 50 are sold out on 18 Dec. Taksaka 34 only has the Luxury car left at Rp1.665.000.",
+    "The Sumber Alam 18:25 bus at Rp170k is the cheapest way there, but the 06:20 Temon drop is 44 km out: you reach UTY about 07:25, 25 min past the 07:00 arrival buffer. Dropping at Gamping (06:50, 8.4 km) is closer.",
+    "Return buses on 19 Dec: the Sumber Alam runs in the list all leave 15:00-15:30, so the filter hides them. DAMRI 18:00 from the Tugu area at Rp180k is the cheapest that clears a 17:00 finish.",
+    "Flight buffers are 150 min before the start and 120 min after the end, so only the 20:00 Batik Air on 19 Dec clears the return."
+   ],
+   "jogjaMap": {
+    "venue": "Universitas Teknologi Yogyakarta, Jombor Lor",
+    "sub": "1.5 km from Jombor: 20 min walk or a 2 min ride",
+    "title": "Schematic route from Temon to Universitas Teknologi Yogyakarta",
+    "desc": "Schematic, not to scale. Read downward: Temon, YIA or Wates station, Yogyakarta station, Trans Jogja stop, Trans Jogja 8 with its 18 intermediate stops, Terminal Jombor, Universitas Teknologi Yogyakarta in Jombor Lor, Mlati.",
+    "full": false
+   },
+   "lastMile": {
+    "title": "Last mile to Universitas Teknologi Yogyakarta",
+    "intro": "Road distances from OSRM (OpenStreetMap) to Jl. Siliwangi, Jombor Lor, read 12 Dec 2026. Times are free-flow, so add for traffic.",
+    "items": [
+     {
+      "label": "Terminal Jombor",
+      "text": "1.5 km, 2 min by car. The Trans Jogja 8 line from Tugu ends here, so this is the stop to aim for; the walk is about 20 min."
+     },
+     {
+      "label": "Stasiun Yogyakarta (Tugu)",
+      "text": "7.5 km, about 20-30 min in traffic."
+     },
+     {
+      "label": "Agen Sumber Alam Gamping",
+      "text": "8.4 km."
+     },
+     {
+      "label": "Terminal Giwangan",
+      "text": "18.3 km."
+     },
+     {
+      "label": "Sumber Alam Temon",
+      "text": "44.1 km, about 1 h. The 06:20 drop plus a car reaches the venue about 07:25, 25 min past the 07:00 arrival buffer."
+     }
+    ],
+    "taxi": "Grab and Gojek car limits in DIY are Rp3,900-6,500 per km (Kepgub DIY 419/KEP/2023), so Jombor to the venue is about Rp6k-10k and Gamping about Rp33k-55k by our own calculation. No live app price was checked."
+   }
   }
  ]
 }

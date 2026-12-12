@@ -149,10 +149,11 @@ a{color:var(--acc)}footer{margin:2rem 0 1rem;font-size:.85rem;color:var(--mut)}
 <text class="s" x="50" y="728">arrive 06:59 on that schedule, 37 min ride,</text>
 <text class="s" x="50" y="740">19 stops</text>
 <circle class="dot" cx="30" cy="766" r="10" style="fill:var(--acc)"/>
-<text x="50" y="770">Garuda Spark Innovation Hub, Mlati</text>
-<text class="s" x="50" y="784">walk 10 min (700 m), about 07:08</text>
+<text x="50" y="770" id="jm-venue">Garuda Spark Innovation Hub, Mlati</text>
+<text class="s" x="50" y="784" id="jm-sub">walk 10 min (700 m), about 07:08</text>
 </svg>
 <p class="mut" style="margin:.4rem 0 0">Schematic, not to scale; dotted lines are walks or taxi rides. The Trans Jogja 8 stops and the 06:22 to 06:59 times come from Google Maps screenshots (they show no date) and are scheduled, not live. Prameks is left off because its Wojo 05:32 train is too early for the 06:20 Temon arrival. KA Bandara YIA first and last trains are from <a href="https://travel.kompas.com/read/2026/11/20/163100127/kereta-prameks-akan-diperpanjang-sampai-kebumen-mulai-1-desember-2026">Kompas, 20 Nov 2026</a>.</p>
+<div id="jogja-full">
 <h3 id="temon-options" style="margin:1rem 0 .3rem;font-size:1rem">Temon to Garuda Spark by 09:00: 3 options (unverified estimates, checked 28 Nov 20:15 WIB)</h3>
 <ol class="mut" style="margin:.3rem 0 0;padding-left:1.2rem">
 <li><b>Stay on the Sumber Alam bus to Gamping</b> (stops there 06:50 per Traveloka), then a taxi of about 30 min (about 10 km). At the venue near 07:30, so it makes 09:00. The Sumber Alam 685 listing ends at Temon, so ask Sumber Alam or Traveloka whether you can stay on to Gamping. Not confirmed.</li>
@@ -182,16 +183,24 @@ a{color:var(--acc)}footer{margin:2rem 0 1rem;font-size:.85rem;color:var(--mut)}
 <li><b>Gojek/Grab motorbike:</b> published Rp2,000 to Rp2,500 per km in Zone I with a Rp8k to Rp10k minimum (KP 667/2022, <a href="https://hargabbmhariini.com/tarif-ojol/">hargabbmhariini.com</a>). Own calculation: about Rp20k to Rp25k from Gamping. From Temon it would be about Rp88k to Rp110k, but 44 km on a bike with luggage is not realistic and most drivers may decline: unverified.</li>
 </ul>
 </div>
+</div>
+</section>
+<section id="last-mile" hidden>
+<h2 id="last-mile-h"></h2>
+<p class="mut" id="last-mile-intro"></p>
+<ul class="mut" id="last-mile-list" style="padding-left:1.2rem"></ul>
+<p class="mut" id="last-mile-taxi"></p>
 </section>
 <footer>Built with AI assistance (Instinct and others). Each row labels whether its current details were live-checked; unverified rows rely on older listings or estimates. Open source, AGPL-3.0: <a href="https://github.com/irvan-putra/singgah">github.com/irvan-putra/singgah</a>.</footer>
 <script>
 const $=id=>document.getElementById(id);
 const rp=(n,m)=>n==null?"n/a":"Rp"+Math.round(n/1000).toLocaleString("id-ID")+"k"+(m&&m!==n?"-"+Math.round(m/1000).toLocaleString("id-ID")+"k":"");
 const dd=d=>d?new Date(d+"T00:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"}):"";
-let data,trip,sortKey="price",sortDir=1,filt={dir:"out",modes:["train","bus","shuttle","flight"]},modePanelOpen=true;
+let data,trip,sortKey="price",sortDir=1,filt={dir:"out",modes:["train","bus","shuttle","flight"]},dirTouched=false;
 const cols=[ ["dep","Departs"],["arr","Arrives"],["price","Price"] ];
 const key=(l,k)=>k==="dep"?l.depDate+l.dep:k==="arr"?(l.arrDate?l.arrDate+l.arr:"9"):k==="price"?(l.price??1e12):k==="dir"?l.dir:k==="note"?l.note:l.train;
 const evStart=()=>trip.event.date+trip.event.start, evEnd=()=>trip.event.date+trip.event.end;
+const defaultDir=t=>{const[Y,M,D]=t.event.date.split("-").map(Number),[h,m]=t.event.start.split(":").map(Number);return Date.now()>=Date.UTC(Y,M-1,D,h-7,m)?"back":"out"};
 const BUF={out:{ground:90,flight:150},back:{ground:60,flight:120}};
 const mins=t=>{const[h,m]=t.split(":").map(Number);return h*60+m};
 const addm=(d,t,m)=>{const x=new Date(d+"T00:00:00");x.setMinutes(mins(t)+m);const p=n=>String(n).padStart(2,"0");return x.getFullYear()+"-"+p(x.getMonth()+1)+"-"+p(x.getDate())+p(x.getHours())+":"+p(x.getMinutes())};
@@ -206,10 +215,16 @@ function verdict(l){
  const need=addm(trip.event.date,trip.event.end,bufOf(l));
  return (l.depDate+l.dep)>=need?["leaves after the event","ok"]:["leaves too early","no"]}
 const varHtml=l=>{if(!l.variants)return"";const li=l.variants.map(v=>`<li>${v.depDate&&v.depDate!==l.depDate?dd(v.depDate)+" ":""}${v.dep} ${v.from} to ${v.to}, arrives ${v.arrDate&&v.arrDate!==l.arrDate?dd(v.arrDate)+" ":""}${v.arr}${v.note?`<br><span class="mut">${v.note}</span>`:""}</li>`).join("");return `<details style="margin-top:4px"><summary>${l.variants.length} pickup, drop-off and time variants</summary><ul style="margin:.3rem 0 0;padding-left:1.1rem">${li}</ul></details>`};
+function renderMap(){const d=trip.jogjaMap,isPy=trip.id==="pyjogja-dec-2026";$("jogja-details").hidden=!(d||isPy);$("jogja-full").hidden=!(d?d.full:isPy);if(!d)return;
+ const v=$("jm-venue"),sb=$("jm-sub");if(v&&d.venue)v.textContent=d.venue;if(sb&&d.sub)sb.textContent=d.sub;if(d.title)$("jm-t").textContent=d.title;if(d.desc)$("jm-d").textContent=d.desc}
+function renderLastMile(){const m=trip.lastMile;$("last-mile").hidden=!m;if(!m)return;
+ $("last-mile-h").textContent=m.title||"Last mile to the venue";$("last-mile-intro").textContent=m.intro||"";
+ $("last-mile-list").innerHTML=(m.items||[]).map(i=>`<li><b>${i.label}</b>: ${i.text}</li>`).join("");$("last-mile-taxi").textContent=m.taxi||""}
 function render(){
- $("head").innerHTML=`<div><b>${trip.event.name}</b>, ${dd(trip.event.date)} ${trip.event.start}-${trip.event.end} (WIB)<br><span class="mut">${trip.event.place}</span></div>`;
+ $("head").innerHTML=`<div><b>${trip.event.name}</b>, ${dd(trip.event.date)} ${trip.event.start}-${trip.event.end} (WIB)<br><span class="mut">${trip.event.place}</span>${trip.event.windowNote?`<br><span class="mut">${trip.event.windowNote}</span>`:""}</div>`;
  $("book").href=trip.book||"#";
- $("jogja-details").hidden=trip.id!=="pyjogja-dec-2026";
+ renderMap();
+ renderLastMile();
  const label={train:"Train",bus:"Bus",shuttle:"Shuttle",flight:"Flight"};
  const legs=trip.legs.filter(l=>verdict(l)[1]!=="no");
  const order=["train","bus","shuttle","flight"];
@@ -221,14 +236,14 @@ function render(){
  $("ranges").innerHTML=[['Going','out'],['Return','back']].map(([title,dir])=>{const lines=rangeLines(dir);return lines?`<b>${title}</b><br>${lines}`:""}).filter(Boolean).join("<br><br>");if(!trip.legs.length)$("ranges").innerHTML=trip.status||"No transport options yet.";
  const byId=Object.fromEntries(trip.legs.map(l=>[l.id,l]));
  const buyFor=l=>{const m=l.mode||"train";const c=trip.combos.find(c=>c.legs.includes(l.id))||trip.combos.find(c=>c.legs.some(i=>(byId[i].mode||"train")===m));if(!c)return"";let bs=c.buy||[];
-  if(m==="bus"||m==="shuttle")bs=bs.filter(b=>l.dir==="out"?!/Jogja to Jakarta|^Return/.test(b.label):!/Jakarta to Jogja|^Going/.test(b.label)||/Traveloka/.test(b.label));
+  if(m==="bus"||m==="shuttle")bs=bs.filter(b=>l.dir==="out"?!/Jogja to Jakarta|Yogyakarta to Jakarta|^Return/.test(b.label):!/Jakarta to Jogja|Jakarta to Yogyakarta|^Going/.test(b.label));
   return bs.map(b=>`<a href="${b.url}">${b.label}</a>`).join(" | ")};
  const modes=[...new Set(trip.legs.map(l=>l.mode||"train"))].sort((a,b)=>["train","bus","shuttle","flight"].indexOf(a)-["train","bus","shuttle","flight"].indexOf(b));
  const modeName={train:"Train",bus:"Bus",shuttle:"Shuttle",flight:"Flight"};
- const chips=[["dir","out","Going"],["dir","back","Return"],["mode","toggle","Transport"]];
- $("chips").innerHTML=chips.map(([k,v,t])=>`<button aria-pressed="${k==="mode"?modePanelOpen:filt.dir===v}" data-k="${k}" data-v="${v}">${t}</button>`).join("");
- $("chips").querySelectorAll("button").forEach(b=>b.onclick=()=>{if(b.dataset.k==="dir")filt.dir=b.dataset.v;else modePanelOpen=!modePanelOpen;render()});
- const panel=$("mode-panel");panel.hidden=!modePanelOpen;
+ const chips=[["out","Going"],["back","Return"]];
+ $("chips").innerHTML=chips.map(([v,t])=>`<button aria-pressed="${filt.dir===v}" data-v="${v}">${t}</button>`).join("");
+ $("chips").querySelectorAll("button").forEach(b=>b.onclick=()=>{filt.dir=b.dataset.v;dirTouched=true;render()});
+ const panel=$("mode-panel");
  panel.innerHTML=modes.map(m=>`<label><input type="checkbox" data-mode="${m}" ${filt.modes.includes(m)?"checked":""}> ${modeName[m]||m}</label>`).join("");
  panel.querySelectorAll("input").forEach(c=>c.onchange=()=>{filt.modes=c.checked?[...filt.modes,c.dataset.mode]:filt.modes.filter(m=>m!==c.dataset.mode);render()});
  const sortText={train:["name A to Z","name Z to A"],dep:["earliest departure first","latest departure first"],arr:["earliest arrival first","latest arrival first"],price:["cheapest first","most expensive first"],note:["note A to Z","note Z to A"]};
@@ -264,15 +279,16 @@ fetch("data/trips.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then
  data=d;const sel=$("trip");sel.innerHTML=d.trips.map(t=>`<option value="${t.id}">${t.title}</option>`).join("");
  const Q=new URLSearchParams(location.search);const want=Q.get("trip");if(want)sel.value=want;
  const readURL=()=>{const q=new URLSearchParams(location.search);const w=q.get("trip");if(w&&data.trips.some(t=>t.id===w))sel.value=w;
-  const all=["train","bus","shuttle","flight"];filt.dir=q.get("dir")==="back"?"back":"out";
+  const all=["train","bus","shuttle","flight"];
   const m=q.get("modes");filt.modes=m===null?all.slice():m==="none"?[]:m.split(",").filter(x=>all.includes(x));
   const s=q.get("sort");sortKey=["train","dep","arr","price"].includes(s)?s:"price";sortDir=q.get("order")==="desc"?-1:1;
-  trip=data.trips.find(t=>t.id===sel.value)||data.trips[0]};
+  trip=data.trips.find(t=>t.id===sel.value)||data.trips[0];
+  const dq=q.get("dir");dirTouched=dq==="back"||dq==="out";filt.dir=dirTouched?dq:defaultDir(trip)};
  window.syncURL=()=>{const q=new URLSearchParams();q.set("trip",trip.id);q.set("dir",filt.dir);
   if(filt.modes.length!==4)q.set("modes",filt.modes.length?filt.modes.join(","):"none");
   q.set("sort",sortKey);q.set("order",sortDir>0?"asc":"desc");
   const u="?"+q.toString();if(u!==location.search){history[window.firstSync?"pushState":"replaceState"](null,"",u)}window.firstSync=true};
- readURL();window.go=()=>{trip=data.trips.find(t=>t.id===sel.value)||data.trips[0];render()};sel.onchange=window.go;
+ readURL();window.go=()=>{trip=data.trips.find(t=>t.id===sel.value)||data.trips[0];if(!dirTouched)filt.dir=defaultDir(trip);render()};sel.onchange=window.go;
  window.addEventListener("popstate",()=>{readURL();window.noPush=true;render()});window.go();
 }).catch(e=>{document.body.insertAdjacentText("afterbegin","Could not load data/trips.json: "+e)});
 </script>
