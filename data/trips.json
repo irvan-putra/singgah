@@ -1951,7 +1951,8 @@
      "note": "Direct. Cheapest Lion Air direct that day among the times listed. Day before the event, needs a hotel night. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Lion Air"
     },
     {
      "id": "f-out-11-pelita-1715",
@@ -1969,7 +1970,8 @@
      "note": "Direct. Cheapest Pelita Air direct that day among the times listed. Day before the event, needs a hotel night. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Pelita Air"
     },
     {
      "id": "f-out-11-super-0700",
@@ -1987,7 +1989,8 @@
      "note": "Direct. Cheapest Super Air Jet direct that day among the times listed. Day before the event, needs a hotel night. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Super Air Jet"
     },
     {
      "id": "f-out-11-batik-0755",
@@ -2005,7 +2008,8 @@
      "note": "Direct. Cheapest Batik Air Indonesia direct that day among the times listed. Day before the event, needs a hotel night. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Batik Air Indonesia"
     },
     {
      "id": "f-out-11-citilink-1230",
@@ -2023,7 +2027,8 @@
      "note": "Direct. Cheapest Citilink direct that day among the times listed. Day before the event, needs a hotel night. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Citilink"
     },
     {
      "id": "f-out-11-garuda-0750",
@@ -2041,7 +2046,8 @@
      "note": "Direct. Cheapest Garuda Indonesia direct that day among the times listed. Day before the event, needs a hotel night. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Garuda Indonesia"
     },
     {
      "id": "f-out-12-lion-0330",
@@ -2059,7 +2065,8 @@
      "note": "Direct, very early: arrives 05:00 on event day, enough margin before the 08:00 start. Cheapest direct that arrives in time. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Lion Air"
     },
     {
      "id": "f-back-12-lion-1700",
@@ -2077,7 +2084,8 @@
      "note": "Direct, leaves after the event (ends 15:00). Cheapest Lion Air direct from 17:00 that day. Add venue to airport travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Lion Air"
     },
     {
      "id": "f-back-12-super-1940",
@@ -2095,7 +2103,8 @@
      "note": "Direct, leaves after the event (ends 15:00). Cheapest Super Air Jet direct from 17:00 that day. Add venue to airport travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Super Air Jet"
     },
     {
      "id": "f-back-12-pelita-1825",
@@ -2113,7 +2122,8 @@
      "note": "Direct, leaves after the event (ends 15:00). Cheapest Pelita Air direct from 17:00 that day. Add venue to airport travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Pelita Air"
     },
     {
      "id": "f-back-12-batik-1810",
@@ -2131,7 +2141,8 @@
      "note": "Direct, leaves after the event (ends 15:00). Cheapest Batik Air Indonesia direct from 17:00 that day. Add venue to airport travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Batik Air Indonesia"
     },
     {
      "id": "f-back-12-citilink-1715",
@@ -2149,7 +2160,8 @@
      "note": "Direct, leaves after the event (ends 15:00). Cheapest Citilink direct from 17:00 that day. Add venue to airport travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Citilink"
     },
     {
      "id": "f-back-12-garuda-1800",
@@ -2167,7 +2179,8 @@
      "note": "Direct, leaves after the event (ends 15:00). Cheapest Garuda Indonesia direct from 17:00 that day. Add venue to airport travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Garuda Indonesia"
     },
     {
      "id": "f-back-13-lion-1700",
@@ -2185,7 +2198,8 @@
      "note": "Direct. Cheapest Lion Air direct that day among the times listed. Day after the event, needs a hotel night. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Lion Air"
     },
     {
      "id": "f-back-13-super-1940",
@@ -2203,7 +2217,8 @@
      "note": "Direct. Cheapest Super Air Jet direct that day among the times listed. Day after the event, needs a hotel night. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Super Air Jet"
     },
     {
      "id": "f-back-13-batik-1810",
@@ -2221,7 +2236,8 @@
      "note": "Direct. Cheapest Batik Air Indonesia direct that day among the times listed. Day after the event, needs a hotel night. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Batik Air Indonesia"
     },
     {
      "id": "f-back-13-pelita-1045",
@@ -2239,7 +2255,8 @@
      "note": "Direct. Cheapest Pelita Air direct that day among the times listed. Day after the event, needs a hotel night. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Pelita Air"
     },
     {
      "id": "f-back-13-citilink-1435",
@@ -2257,7 +2274,8 @@
      "note": "Direct. Cheapest Citilink direct that day among the times listed. Day after the event, needs a hotel night. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Citilink"
     },
     {
      "id": "f-back-13-garuda-0820",
@@ -2275,7 +2293,8 @@
      "note": "Direct. Cheapest Garuda Indonesia direct that day among the times listed. Day after the event, needs a hotel night. Add airport to venue travel (not priced).",
      "mode": "flight",
      "priceMax": null,
-     "verified": true
+     "verified": true,
+     "airline": "Garuda Indonesia"
     },
     {
      "id": "b-out-11-sinarjaya-execut-1145",
@@ -4640,7 +4659,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: CGK to KUL direct. IDR 1.639.341. Listing price; the fare moves with the date and the seat.",
      "note": "Cheapest fare in the 19 Dec list. Lands 22:00, so a late arrival in KL.",
-     "verified": true
+     "verified": true,
+     "airline": "AirAsia (Malaysia)"
     },
     {
      "id": "ak-id-0500",
@@ -4658,7 +4678,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: CGK to KUL direct. IDR 1.676.755. Listing price; the fare moves with the date and the seat.",
      "note": "Early start, full day in KL on arrival.",
-     "verified": true
+     "verified": true,
+     "airline": "AirAsia Indonesia"
     },
     {
      "id": "batik-my-0515",
@@ -4676,7 +4697,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: CGK to KUL direct. IDR 1.716.619. Listing price; the fare moves with the date and the seat.",
      "note": "Early morning departure.",
-     "verified": true
+     "verified": true,
+     "airline": "Batik Air Malaysia"
     },
     {
      "id": "ak-my-1310",
@@ -4694,7 +4716,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: CGK to KUL direct. IDR 1.738.758. Listing price; the fare moves with the date and the seat.",
      "note": "Afternoon flight.",
-     "verified": true
+     "verified": true,
+     "airline": "AirAsia (Malaysia)"
     },
     {
      "id": "citilink-1555",
@@ -4712,7 +4735,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: CGK to KUL direct. IDR 1.834.000. Listing price; the fare moves with the date and the seat.",
      "note": "Late afternoon, lands in time for dinner.",
-     "verified": true
+     "verified": true,
+     "airline": "Citilink"
     },
     {
      "id": "ak-id-1410",
@@ -4730,7 +4754,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: CGK to KUL direct. IDR 1.878.050. Listing price; the fare moves with the date and the seat.",
      "note": "Afternoon flight.",
-     "verified": true
+     "verified": true,
+     "airline": "AirAsia Indonesia"
     },
     {
      "id": "ak-my-0835",
@@ -4748,7 +4773,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: CGK to KUL direct. IDR 1.901.059. Listing price; the fare moves with the date and the seat.",
      "note": "Morning flight.",
-     "verified": true
+     "verified": true,
+     "airline": "AirAsia (Malaysia)"
     },
     {
      "id": "transnusa-0520",
@@ -4766,7 +4792,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: CGK to KUL direct. IDR 2.021.472. Listing price; the fare moves with the date and the seat.",
      "note": "The only row in the list that shows a baggage allowance: 1 x 20 kg.",
-     "verified": true
+     "verified": true,
+     "airline": "TransNusa"
     },
     {
      "id": "batik-my-0645-20",
@@ -4784,7 +4811,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: KUL to CGK direct. IDR 1.369.183. Listing price; the fare moves with the date and the seat.",
      "note": "Cheapest fare in the 20 Dec list. Very early check-in.",
-     "verified": true
+     "verified": true,
+     "airline": "Batik Air Malaysia"
     },
     {
      "id": "ak-id-1520-20",
@@ -4802,7 +4830,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: KUL to CGK direct. IDR 1.508.149. Listing price; the fare moves with the date and the seat.",
      "note": "Afternoon return.",
-     "verified": true
+     "verified": true,
+     "airline": "AirAsia Indonesia"
     },
     {
      "id": "ak-id-0835-20",
@@ -4820,7 +4849,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: KUL to CGK direct. IDR 1.600.873. Listing price; the fare moves with the date and the seat.",
      "note": "Morning return.",
-     "verified": true
+     "verified": true,
+     "airline": "AirAsia Indonesia"
     },
     {
      "id": "batik-my-1015-20",
@@ -4838,7 +4868,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: KUL to CGK direct. IDR 1.614.691. Listing price; the fare moves with the date and the seat.",
      "note": "Mid-morning return.",
-     "verified": true
+     "verified": true,
+     "airline": "Batik Air Malaysia"
     },
     {
      "id": "ak-my-1900-20",
@@ -4856,7 +4887,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: KUL to CGK direct. IDR 1.617.209. Listing price; the fare moves with the date and the seat.",
      "note": "Evening return, a full day in KL.",
-     "verified": true
+     "verified": true,
+     "airline": "AirAsia (Malaysia)"
     },
     {
      "id": "ak-my-0655-20",
@@ -4874,7 +4906,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: KUL to CGK direct. IDR 1.621.952. Listing price; the fare moves with the date and the seat.",
      "note": "Early morning return.",
-     "verified": true
+     "verified": true,
+     "airline": "AirAsia (Malaysia)"
     },
     {
      "id": "ak-id-2045-20",
@@ -4892,7 +4925,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: KUL to CGK direct. IDR 1.645.840. Listing price; the fare moves with the date and the seat.",
      "note": "Latest return on 20 Dec.",
-     "verified": true
+     "verified": true,
+     "airline": "AirAsia Indonesia"
     },
     {
      "id": "citilink-2010-21",
@@ -4910,7 +4944,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: KUL to CGK direct. IDR 1.488.284. Listing price; the fare moves with the date and the seat.",
      "note": "Cheapest fare in the 21 Dec list, for one more night in KL.",
-     "verified": true
+     "verified": true,
+     "airline": "Citilink"
     },
     {
      "id": "ak-my-1130-21",
@@ -4928,7 +4963,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: KUL to CGK direct. IDR 1.498.294. Listing price; the fare moves with the date and the seat.",
      "note": "Midday return on 21 Dec.",
-     "verified": true
+     "verified": true,
+     "airline": "AirAsia (Malaysia)"
     },
     {
      "id": "ak-my-1705-21",
@@ -4946,7 +4982,8 @@
      "priceMax": null,
      "priceNote": "tiket.com flight listing. checked live 13 Dec 2026 10:40-10:41 WIB: KUL to CGK direct. IDR 1.502.685. Listing price; the fare moves with the date and the seat.",
      "note": "Late afternoon return on 21 Dec.",
-     "verified": true
+     "verified": true,
+     "airline": "AirAsia (Malaysia)"
     }
    ],
    "combos": [
