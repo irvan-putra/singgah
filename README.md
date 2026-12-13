@@ -2,6 +2,8 @@
 
 a sortable train, bus and shuttle options table for a trip, on github pages. phone-first. it is a reading aid, not a booking site: seats and fares are not checked live.
 
+working on this with an AI agent? point it at AGENTS.md: the data fields, how to add a trip, the fare rules and how to check the page.
+
 live site: https://vanipy.com/singgah/
 
 trips so far: jakarta to kuala lumpur (a fare board with no event: sample weekend dates, nothing hidden by time), jakarta to jogja for PyJogja (sat 5 dec 2026, Garuda Spark Innovation Hub), jakarta to surabaya for SurabayaDev (sat 12 dec 2026), and jakarta to jogja for Bancakan JogjaDevs (sat 19 dec 2026, Universitas Teknologi Yogyakarta, Jombor Lor, Mlati). hides every option that is sold out, arrives too late for the start or leaves before the event ends (buffers: 90 min before start, 60 min after end; airport 150 and 120).

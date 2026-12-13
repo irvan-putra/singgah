@@ -46,6 +46,7 @@ tr.cheapest td{background:color-mix(in srgb,var(--acc) 10%,transparent)}
 .jmap svg{width:100%;height:auto;display:block;font-family:system-ui,sans-serif}
 .jmap .ln{stroke-width:5;fill:none;stroke-linecap:round}.jmap .dot{fill:var(--card);stroke:var(--fg);stroke-width:3}
 .jmap text{fill:var(--fg);font-size:13px}.jmap .s{fill:var(--mut);font-size:11px}.jmap .dash{stroke-dasharray:2 9}
+#agentnote{font-size:.82rem;color:var(--mut);margin:.1rem 0 .7rem;padding-left:8px;border-left:3px solid var(--line)}
 a{color:var(--acc)}footer{margin:2rem 0 1rem;font-size:.85rem;color:var(--mut)}
 .picklist{list-style:none;padding:0;margin:.8rem 0;display:grid;gap:8px}
 .pickcard{display:block;width:100%;text-align:left;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;min-height:44px}
@@ -55,6 +56,7 @@ a{color:var(--acc)}footer{margin:2rem 0 1rem;font-size:.85rem;color:var(--mut)}
 </style>
 </head>
 <body>
+<p id="agentnote">For AI agents: <a href="AGENTS.md">AGENTS.md</a> has the data fields, how to add a trip and the fare rules.</p>
 <p id="tripwrap" hidden><label>Trip <select id="trip"></select></label></p>
 <section id="pick" hidden>
 <h1>Pick a trip</h1>
@@ -68,6 +70,7 @@ a{color:var(--acc)}footer{margin:2rem 0 1rem;font-size:.85rem;color:var(--mut)}
 <h2 id="h-transport">All transport</h2>
 <div class="chips" id="chips"></div>
 <div class="mode-panel" id="mode-panel"></div>
+<div class="mode-panel" id="air-panel" hidden></div>
 <p class="mut" id="state"></p>
 <table id="tbl"><thead><tr id="hr"></tr></thead><tbody id="rows"></tbody></table>
 <p class="mut" id="count"></p>
@@ -207,7 +210,7 @@ a{color:var(--acc)}footer{margin:2rem 0 1rem;font-size:.85rem;color:var(--mut)}
 const $=id=>document.getElementById(id);
 const rp=(n,m)=>n==null?"n/a":"Rp"+Math.round(n/1000).toLocaleString("id-ID")+"k"+(m&&m!==n?"-"+Math.round(m/1000).toLocaleString("id-ID")+"k":"");
 const dd=d=>d?new Date(d+"T00:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"}):"";
-let data,trip,sortKey="price",sortDir=1,filt={dir:"out",modes:["train","bus","shuttle","flight"]},dirTouched=false;
+let data,trip,sortKey="price",sortDir=1,filt={dir:"out",modes:["train","bus","shuttle","flight"],airlines:null},dirTouched=false;
 const cols=[ ["dep","Departs"],["arr","Arrives"],["price","Price"] ];
 const key=(l,k)=>k==="dep"?l.depDate+l.dep:k==="arr"?(l.arrDate?l.arrDate+l.arr:"9"):k==="price"?(l.price??1e12):k==="dir"?l.dir:k==="note"?l.note:l.train;
 const evStart=()=>trip.event.date+trip.event.start, evEnd=()=>trip.event.date+trip.event.end;
@@ -232,7 +235,7 @@ function renderMap(){const d=trip.jogjaMap,isPy=trip.id==="pyjogja-dec-2026";$("
 function renderLastMile(){const m=trip.lastMile;$("last-mile").hidden=!m;if(!m)return;
  $("last-mile-h").textContent=m.title||"Last mile to the venue";$("last-mile-intro").textContent=m.intro||"";
  $("last-mile-list").innerHTML=(m.items||[]).map(i=>`<li><b>${i.label}</b>: ${i.text}</li>`).join("");$("last-mile-taxi").textContent=m.taxi||""}
-const CHROME=["tripwrap","head","ranges","h-transport","chips","mode-panel","state","tbl","count","h-sources","src","book-p"];
+const CHROME=["tripwrap","head","ranges","h-transport","chips","mode-panel","air-panel","state","tbl","count","h-sources","src","book-p"];
 function setChrome(on){CHROME.forEach(id=>{const e=$(id);if(e)e.hidden=!on});$("pick").hidden=on;if(!on){$("jogja-details").hidden=true;$("last-mile").hidden=true}}
 function renderPick(){
  $("pick-list").innerHTML=data.trips.map(t=>{const e=t.event;return `<li><button class="pickcard" data-id="${t.id}"><b>${e.name}</b><span>${e.date?`${dd(e.date)}, ${e.start}-${e.end} WIB`:(e.when||"no fixed date")}</span><span>${e.place}</span></button></li>`}).join("");
@@ -267,10 +270,17 @@ function render(noSync){
  const panel=$("mode-panel");
  panel.innerHTML=modes.map(m=>`<label><input type="checkbox" data-mode="${m}" ${filt.modes.includes(m)?"checked":""}> ${modeName[m]||m}</label>`).join("");
  panel.querySelectorAll("input").forEach(c=>c.onchange=()=>{filt.modes=c.checked?[...filt.modes,c.dataset.mode]:filt.modes.filter(m=>m!==c.dataset.mode);render()});
+ const brands=[...new Set(legs.filter(l=>l.airline).map(l=>l.airline))].sort();
+ const ap=$("air-panel");ap.hidden=brands.length<2;
+ if(!ap.hidden){
+  ap.innerHTML=`<span class="mut" style="align-self:center;font-size:.92rem">Airline</span>`+brands.map(b=>`<label><input type="checkbox" data-air="${b}" ${filt.airlines===null||filt.airlines.includes(b)?"checked":""}> ${b}</label>`).join("");
+  ap.querySelectorAll("input").forEach(c=>c.onchange=()=>{const on=[...ap.querySelectorAll("input")].filter(i=>i.checked).map(i=>i.dataset.air);filt.airlines=on.length===brands.length?null:on;render()});
+ }
  const sortText={train:["name A to Z","name Z to A"],dep:["earliest departure first","latest departure first"],arr:["earliest arrival first","latest arrival first"],price:["cheapest first","most expensive first"],note:["note A to Z","note Z to A"]};
  const activeModes=filt.modes.filter(m=>modes.includes(m));
  const filterText=(filt.dir==="out"?"Going options only":"Return options only")+` · ${activeModes.length===modes.length?"all transport":activeModes.length===0?"no transport modes selected":activeModes.map(m=>modeName[m]||m).join(", ")+" only"}`;
- $("state").textContent=filterText+" · "+sortText[sortKey][sortDir>0?0:1]+" (tap a heading again to flip)";
+ const airText=filt.airlines===null?"":" · "+(filt.airlines.length?filt.airlines.join(", ")+" only":"no airline selected");
+ $("state").textContent=filterText+airText+" · "+sortText[sortKey][sortDir>0?0:1]+" (tap a heading again to flip)";
  $("hr").innerHTML=cols.map(([k,t])=>`<th ${k?`data-k="${k}" ${k===sortKey?`aria-sort="${sortDir>0?"ascending":"descending"}" data-arrow="${sortDir>0?" ▲":" ▼"}"`:""}`:""}>${t}</th>`).join("");
  $("hr").querySelectorAll("th[data-k]").forEach(h=>h.onclick=()=>{const k=h.dataset.k;if(sortKey===k)sortDir*=-1;else{sortKey=k;sortDir=1}render()});
  const cheap={};
@@ -280,7 +290,7 @@ function render(noSync){
   if(vs.length)cheap[dir+"-any"]=vs.reduce((a,b)=>a.price<b.price?a:b).id;
   if(tr.length)cheap[dir+"-train"]=tr.reduce((a,b)=>a.price<b.price?a:b).id;
  });
- let ls=legs.filter(l=>l.dir===filt.dir&&filt.modes.includes(l.mode||"train"));
+ let ls=legs.filter(l=>l.dir===filt.dir&&filt.modes.includes(l.mode||"train")&&(filt.airlines===null||!l.airline||filt.airlines.includes(l.airline)));
  ls.sort((a,b)=>{const x=key(a,sortKey),y=key(b,sortKey);return (x>y?1:x<y?-1:0)*sortDir});
  $("rows").innerHTML=ls.map(l=>{const[v,c]=verdict(l);
   const isC=l.id===cheap[l.dir+"-any"],isCT=l.id===cheap[l.dir+"-train"]&&!isC;
@@ -303,12 +313,14 @@ fetch("data/trips.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then
  const readURL=()=>{const q=new URLSearchParams(location.search);const w=q.get("trip");if(w&&data.trips.some(t=>t.id===w))sel.value=w;
   const all=["train","bus","shuttle","flight"];
   const m=q.get("modes");filt.modes=m===null?all.slice():m==="none"?[]:m.split(",").filter(x=>all.includes(x));
+  const al=q.get("airlines");filt.airlines=al===null?null:al.split(",").filter(Boolean);
   const s=q.get("sort");sortKey=["train","dep","arr","price"].includes(s)?s:"price";sortDir=q.get("order")==="desc"?-1:1;
   trip=w?data.trips.find(t=>t.id===w):null;
   if(!trip)return;
   const dq=q.get("dir");dirTouched=dq==="back"||dq==="out";filt.dir=dirTouched?dq:defaultDir(trip)};
  window.syncURL=()=>{if(!trip)return;const q=new URLSearchParams();q.set("trip",trip.id);q.set("dir",filt.dir);
   if(filt.modes.length!==4)q.set("modes",filt.modes.length?filt.modes.join(","):"none");
+  if(filt.airlines!==null)q.set("airlines",filt.airlines.join(","));
   q.set("sort",sortKey);q.set("order",sortDir>0?"asc":"desc");
   const u="?"+q.toString(),push=window.pushNext;window.pushNext=false;if(u!==location.search){history[push?"pushState":"replaceState"](null,"",u)}};
  readURL();
