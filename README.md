@@ -4,7 +4,7 @@ a sortable train, bus and shuttle options table for a trip, on github pages. pho
 
 live site: https://vanipy.com/singgah/
 
-trips so far: jakarta to jogja for PyJogja (sat 5 dec 2026, Garuda Spark Innovation Hub), jakarta to surabaya for SurabayaDev (sat 12 dec 2026), and jakarta to jogja for Bancakan JogjaDevs (sat 19 dec 2026, Universitas Teknologi Yogyakarta, Jombor Lor, Mlati). hides every option that is sold out, arrives too late for the start or leaves before the event ends (buffers: 90 min before start, 60 min after end; airport 150 and 120).
+trips so far: jakarta to kuala lumpur (a fare board with no event: sample weekend dates, nothing hidden by time), jakarta to jogja for PyJogja (sat 5 dec 2026, Garuda Spark Innovation Hub), jakarta to surabaya for SurabayaDev (sat 12 dec 2026), and jakarta to jogja for Bancakan JogjaDevs (sat 19 dec 2026, Universitas Teknologi Yogyakarta, Jombor Lor, Mlati). hides every option that is sold out, arrives too late for the start or leaves before the event ends (buffers: 90 min before start, 60 min after end; airport 150 and 120).
 
 the home page asks you to pick a trip first; a `?trip=` link goes straight to one, and the pick goes into the URL.
 
@@ -24,7 +24,7 @@ public timetable information only: train, class, stations, times and indicative 
 
 ## add another trip
 
-edit `data/trips.json` and add an object to `trips` (copy the first one): `event`, `legs` (each with `dir` out/back, dates, times, price or null, note), and `combos` (lists of leg ids, which carry the buy links). optional: `event.windowNote` (shown under the event), `jogjaMap` (venue label for the Jogja schematic, `full: true` also shows the PyJogja last-mile lists), and `lastMile` (per-trip distances and taxi notes). the page picks it up in the trip menu, or open `?trip=<id>`. open a pull request or just edit.
+edit `data/trips.json` and add an object to `trips` (copy the first one): `event`, `legs` (each with `dir` out/back, dates, times, price or null, note), and `combos` (lists of leg ids, which carry the buy links). optional: `event.when` and `event.note` for a trip with no date (a fare board: the page then filters nothing and shows every option), `event.windowNote` (shown under the event), `jogjaMap` (venue label for the Jogja schematic, `full: true` also shows the PyJogja last-mile lists), and `lastMile` (per-trip distances and taxi notes). the page picks it up in the trip menu, or open `?trip=<id>`. open a pull request or just edit.
 
 ## license
 
