@@ -218,7 +218,7 @@ const addm=(d,t,m)=>{const x=new Date(d+"T00:00:00");x.setMinutes(mins(t)+m);con
 const bufOf=l=>l.bufMin!=null?l.bufMin:BUF[l.dir][(l.mode||"train")==="flight"?"flight":"ground"];
 function verdict(l){
  if(l.soldOut)return["sold out","no"];
- if(!trip.event.date)return["no event to fit","mut"];
+ if(!trip.event.date)return["any date","mut"];
  if(l.dir==="out"){if(!l.arrDate)return["arrival unknown","mut"];
   if(l.arrDate<trip.event.date)return["day before","mut"];
   const need=addm(trip.event.date,trip.event.start,-bufOf(l));
