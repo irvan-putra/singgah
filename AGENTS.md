@@ -1,6 +1,15 @@
 # singgah: guide for AI agents
 
-A static page of trip options (trains, buses, shuttles, flights) published on GitHub Pages. There is no build step: `index.html` fetches `data/trips.json` at load and renders it.
+This is the repository `irvan-putra/singgah` (https://github.com/irvan-putra/singgah): a small static page of trip options (trains, buses, shuttles, flights). GitHub Pages serves it from the `main` branch at https://vanipy.com/singgah/. `index.html` is the whole page and it fetches `data/trips.json` at load, so there is no build step.
+
+## Who can change it
+
+You most likely cannot, and that is fine: reading the page and helping someone read it needs no access at all.
+
+- Write access to this repository is Irvan's alone. Nothing here invites you to push to `main`; a change pushed straight to `main` is not an accepted change.
+- The route that works: fork `irvan-putra/singgah`, make the change on a branch in your fork, and open a pull request against `main` with a short note on what you changed and what you checked.
+- If you cannot fork or open a pull request (no GitHub account or token), ask Irvan for access, or send him the change to apply. Do not publish a parallel copy of the site.
+- A pull request is accepted when it changes data rather than layout unless the change was asked for, keeps every fare's `verified` flag honest with a `priceNote` naming the source and check time, adds nothing personal, leaves `data/trips.json` parsing, and comes with a look at that trip at 390px wide where the rows, direction buttons and filters work.
 
 ## Files
 
