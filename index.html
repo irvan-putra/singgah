@@ -211,13 +211,14 @@ let data,trip,sortKey="price",sortDir=1,filt={dir:"out",modes:["train","bus","sh
 const cols=[ ["dep","Departs"],["arr","Arrives"],["price","Price"] ];
 const key=(l,k)=>k==="dep"?l.depDate+l.dep:k==="arr"?(l.arrDate?l.arrDate+l.arr:"9"):k==="price"?(l.price??1e12):k==="dir"?l.dir:k==="note"?l.note:l.train;
 const evStart=()=>trip.event.date+trip.event.start, evEnd=()=>trip.event.date+trip.event.end;
-const defaultDir=t=>{const[Y,M,D]=t.event.date.split("-").map(Number),[h,m]=t.event.start.split(":").map(Number);return Date.now()>=Date.UTC(Y,M-1,D,h-7,m)?"back":"out"};
+const defaultDir=t=>{if(!t.event.date)return"out";const[Y,M,D]=t.event.date.split("-").map(Number),[h,m]=t.event.start.split(":").map(Number);return Date.now()>=Date.UTC(Y,M-1,D,h-7,m)?"back":"out"};
 const BUF={out:{ground:90,flight:150},back:{ground:60,flight:120}};
 const mins=t=>{const[h,m]=t.split(":").map(Number);return h*60+m};
 const addm=(d,t,m)=>{const x=new Date(d+"T00:00:00");x.setMinutes(mins(t)+m);const p=n=>String(n).padStart(2,"0");return x.getFullYear()+"-"+p(x.getMonth()+1)+"-"+p(x.getDate())+p(x.getHours())+":"+p(x.getMinutes())};
 const bufOf=l=>l.bufMin!=null?l.bufMin:BUF[l.dir][(l.mode||"train")==="flight"?"flight":"ground"];
 function verdict(l){
  if(l.soldOut)return["sold out","no"];
+ if(!trip.event.date)return["no event to fit","mut"];
  if(l.dir==="out"){if(!l.arrDate)return["arrival unknown","mut"];
   if(l.arrDate<trip.event.date)return["day before","mut"];
   const need=addm(trip.event.date,trip.event.start,-bufOf(l));
@@ -234,13 +235,13 @@ function renderLastMile(){const m=trip.lastMile;$("last-mile").hidden=!m;if(!m)r
 const CHROME=["tripwrap","head","ranges","h-transport","chips","mode-panel","state","tbl","count","h-sources","src","book-p"];
 function setChrome(on){CHROME.forEach(id=>{const e=$(id);if(e)e.hidden=!on});$("pick").hidden=on;if(!on){$("jogja-details").hidden=true;$("last-mile").hidden=true}}
 function renderPick(){
- $("pick-list").innerHTML=data.trips.map(t=>{const e=t.event;return `<li><button class="pickcard" data-id="${t.id}"><b>${e.name}</b><span>${dd(e.date)}, ${e.start}-${e.end} WIB</span><span>${e.place}</span></button></li>`}).join("");
+ $("pick-list").innerHTML=data.trips.map(t=>{const e=t.event;return `<li><button class="pickcard" data-id="${t.id}"><b>${e.name}</b><span>${e.date?`${dd(e.date)}, ${e.start}-${e.end} WIB`:(e.when||"no fixed date")}</span><span>${e.place}</span></button></li>`}).join("");
  $("pick-list").querySelectorAll("button").forEach(b=>b.onclick=()=>{trip=data.trips.find(t=>t.id===b.dataset.id);$("trip").value=trip.id;dirTouched=false;filt.dir=defaultDir(trip);window.pushNext=true;render()});
 }
 function render(noSync){
  if(!trip){setChrome(false);renderPick();return}
  setChrome(true);
- $("head").innerHTML=`<div><b>${trip.event.name}</b>, ${dd(trip.event.date)} ${trip.event.start}-${trip.event.end} (WIB)<br><span class="mut">${trip.event.place}</span>${trip.event.windowNote?`<br><span class="mut">${trip.event.windowNote}</span>`:""}</div>`;
+ $("head").innerHTML=`<div><b>${trip.event.name}</b>${trip.event.date?`, ${dd(trip.event.date)} ${trip.event.start}-${trip.event.end} (WIB)`:""}<br><span class="mut">${trip.event.place}</span>${trip.event.windowNote?`<br><span class="mut">${trip.event.windowNote}</span>`:""}${!trip.event.date&&trip.event.when?`<br><span class="mut">${trip.event.when}</span>`:""}${!trip.event.date&&trip.event.note?`<br><span class="mut">${trip.event.note}</span>`:""}</div>`;
  $("book").href=trip.book||"#";
  renderMap();
  renderLastMile();
@@ -266,7 +267,8 @@ function render(noSync){
  panel.innerHTML=modes.map(m=>`<label><input type="checkbox" data-mode="${m}" ${filt.modes.includes(m)?"checked":""}> ${modeName[m]||m}</label>`).join("");
  panel.querySelectorAll("input").forEach(c=>c.onchange=()=>{filt.modes=c.checked?[...filt.modes,c.dataset.mode]:filt.modes.filter(m=>m!==c.dataset.mode);render()});
  const sortText={train:["name A to Z","name Z to A"],dep:["earliest departure first","latest departure first"],arr:["earliest arrival first","latest arrival first"],price:["cheapest first","most expensive first"],note:["note A to Z","note Z to A"]};
- const filterText=(filt.dir==="out"?"Going options only":"Return options only")+` · ${filt.modes.length===modes.length?"all transport":filt.modes.length===0?"no transport modes selected":filt.modes.map(m=>modeName[m]||m).join(", ")+" only"}`;
+ const activeModes=filt.modes.filter(m=>modes.includes(m));
+ const filterText=(filt.dir==="out"?"Going options only":"Return options only")+` · ${activeModes.length===modes.length?"all transport":activeModes.length===0?"no transport modes selected":activeModes.map(m=>modeName[m]||m).join(", ")+" only"}`;
  $("state").textContent=filterText+" · "+sortText[sortKey][sortDir>0?0:1]+" (tap a heading again to flip)";
  $("hr").innerHTML=cols.map(([k,t])=>`<th ${k?`data-k="${k}" ${k===sortKey?`aria-sort="${sortDir>0?"ascending":"descending"}" data-arrow="${sortDir>0?" ▲":" ▼"}"`:""}`:""}>${t}</th>`).join("");
  $("hr").querySelectorAll("th[data-k]").forEach(h=>h.onclick=()=>{const k=h.dataset.k;if(sortKey===k)sortDir*=-1;else{sortKey=k;sortDir=1}render()});
@@ -290,7 +292,7 @@ function render(noSync){
  <td data-l="Note"><span class="${c}">${v}.</span> ${l.note||""}${varHtml(l)}</td>
  <td data-l="Buy">${buyFor(l)}</td></tr>`}).join("");
  const excluded=trip.legs.length-legs.length, unverified=trip.legs.filter(l=>l.verified===false).length;
- $("count").textContent=ls.length+" options shown for this direction and transport selection. "+excluded+" rows excluded by the event-fit filter (sold out, arriving too late, or leaving too early); "+unverified+" options have unverified current prices/availability. Buffers: arrive at least 90 min (airport 150) before start, leave at least 60 min (airport 120) after the end. Tap a column heading to sort.";
+ $("count").textContent=ls.length+" options shown for this direction and transport selection. "+(trip.event.date?excluded+" rows excluded by the event-fit filter (sold out, arriving too late, or leaving too early); buffers: arrive at least 90 min (airport 150) before start, leave at least 60 min (airport 120) after the end. ":"This trip has no event date, so nothing is filtered out by time. ")+unverified+" options have unverified current prices/availability. Tap a column heading to sort.";
  $("src").innerHTML=trip.sources.map(s=>`<li><a href="${s.url}">${s.label}</a></li>`).join("")+(trip.id==="pyjogja-dec-2026"?"<li>Progo 300 fare: a 4 Nov fare listing, also in the CNN list above.</li>":"");
  if(!noSync&&window.syncURL)window.syncURL();
 }
