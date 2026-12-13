@@ -1,6 +1,6 @@
 # singgah
 
-a sortable train, bus and shuttle options table for a trip, on github pages. phone-first. it is a reading aid, not a booking site: seats and fares are not checked live.
+a sortable options table for a trip (trains, buses, shuttles, flights), on github pages. phone-first. it is a reading aid, not a booking site: seats and fares are not checked live.
 
 working on this with an AI agent? point it at AGENTS.md: the data fields, how to add a trip, the fare rules and how to check the page.
 
