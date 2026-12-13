@@ -58,7 +58,7 @@ a{color:var(--acc)}footer{margin:2rem 0 1rem;font-size:.85rem;color:var(--mut)}
 <p id="tripwrap" hidden><label>Trip <select id="trip"></select></label></p>
 <section id="pick" hidden>
 <h1>Pick a trip</h1>
-<p class="mut">Choose an event to see the trains, buses, shuttles and flights that fit it.</p>
+<p class="mut">Choose a trip to see the trains, buses, shuttles and flights that fit it.</p>
 <ul id="pick-list" class="picklist"></ul>
 </section>
 <div id="head"></div>
@@ -243,6 +243,7 @@ function render(noSync){
  setChrome(true);
  $("head").innerHTML=`<div><b>${trip.event.name}</b>${trip.event.date?`, ${dd(trip.event.date)} ${trip.event.start}-${trip.event.end} (WIB)`:""}<br><span class="mut">${trip.event.place}</span>${trip.event.windowNote?`<br><span class="mut">${trip.event.windowNote}</span>`:""}${!trip.event.date&&trip.event.when?`<br><span class="mut">${trip.event.when}</span>`:""}${!trip.event.date&&trip.event.note?`<br><span class="mut">${trip.event.note}</span>`:""}</div>`;
  $("book").href=trip.book||"#";
+ $("book-p").hidden=!trip.legs.some(l=>(l.mode||"train")==="train");
  renderMap();
  renderLastMile();
  const label={train:"Train",bus:"Bus",shuttle:"Shuttle",flight:"Flight"};
