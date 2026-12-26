@@ -32,6 +32,10 @@ edit `data/trips.json` and add an object to `trips` (copy the first one): `event
 
 agpl-3.0. see LICENSE.
 
+## Roadmap
+
+- The trip page is measured in a browser: `tools/coverage.mjs` loads `index.html`, opens a trip, sorts a column twice, switches direction and opens another trip, then prints the ranges the page actually runs (168 of 240 today). The map and last-mile panels, the URL history handling and the missing-data branches are still unmeasured. [#1](https://github.com/irvan-putra/singgah/issues/1)
+
 ---
 
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
