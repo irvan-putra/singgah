@@ -39,3 +39,4 @@ agpl-3.0. see LICENSE.
 ---
 
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
+- [#1 Coverage: measure the trip page in a real browser, and close the gap](https://github.com/irvan-putra/singgah/issues/1)
